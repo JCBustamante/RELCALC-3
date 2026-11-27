@@ -96,6 +96,10 @@ $popup[2] = PopUp(
 
 @slice=NchooseK(3,3);
 
+sub vtex { return "\left\langle " . join(",", @_) . "\right\rangle"; }
+$Atex = vtex($a1,$a2,$a3);
+@Btex = (vtex($b1,$b2,$b3), vtex($c1,$c2,$c3), vtex($d1,$d2,$d3));
+
 Context()->texStrings;
 
 BEGIN_TEXT
@@ -103,20 +107,20 @@ $BR
 
 Déterminer si les vecteurs ci-dessous sont colinéaires, orthogonaux, ou ni l'un ni l'autre.
 $PAR
-Les vecteurs \( \mathbf{a} = $A \)  et 
-\( \mathbf{b} = $B[$slice[0]]  
+Les vecteurs \( \mathbf{a} = $Atex \)  et 
+\( \mathbf{b} = $Btex[$slice[0]]  
  \) sont 
   \{$popup[$slice[0]]->menu\}.
   
   $PAR 
-Les vecteurs \( \mathbf{a} = $A \) et 
-\( \mathbf{c} = $B[$slice[1]]  
+Les vecteurs \( \mathbf{a} = $Atex \) et 
+\( \mathbf{c} = $Btex[$slice[1]]  
 \) sont 
 
   \{$popup[$slice[1]]->menu\}.
 $PAR
-Les vecteurs \( \mathbf{a} = $A \) et 
-\( \mathbf{d} = $B[$slice[2]] \) sont 
+Les vecteurs \( \mathbf{a} = $Atex \) et 
+\( \mathbf{d} = $Btex[$slice[2]] \) sont 
 
   \{$popup[$slice[2]]->menu\}.
 $BR

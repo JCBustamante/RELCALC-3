@@ -76,6 +76,29 @@ $norm = norm($n);
 ## the triangle's area is half the norm of this, or
 $tarea = Compute( "$norm/2" );
 
+## exact values: |n| = sqrt($nn) = $k sqrt($m), with $m squarefree
+$nn = $n1**2 + $n2**2 + $n3**2;
+$k = 1;
+$m = $nn;
+for ( my $d = 2; $d*$d <= $m; $d++ ) {
+    while ( $m % ($d*$d) == 0 ) { $m = $m / ($d*$d); $k = $k * $d; }
+}
+sub radtex { my ($c, $r) = @_;
+    return "$c" if ( $r == 1 );
+    return "\sqrt{$r}" if ( $c == 1 );
+    return "$c\sqrt{$r}";
+}
+$normtex = radtex($k, $m);
+if ( $k % 2 == 0 ) {
+    $areatex = radtex($k/2, $m);
+} else {
+    $areatex = "\frac{" . radtex($k, $m) . "}{2}";
+}
+if ( $m != 1 ) {
+    $normtex = $normtex . " \approx " . sprintf("%.3f", sqrt($nn));
+    $areatex = $areatex . " \approx " . sprintf("%.3f", sqrt($nn)/2);
+}
+
 
 Context("ImplicitEquation");
 Context()->variables->add( z=>'Real' );
@@ -129,8 +152,8 @@ Si on pose \(\overrightarrow{PQ}\) le vecteur du point \(P\) au point \(Q\) et
 et l'aire du parallélogramme engendré par
 \(\overrightarrow{PQ}\) et \(\overrightarrow{PR}\) est
 \[ |\overrightarrow{PQ}\times \overrightarrow{PR}| =
-   |$n| \approx $norm. \]
-Ainsi, puisque l'aire du triangle  \(PQR\) est la moitié de cette valeur, l'aire \( \approx $tarea\).
+   |$n| = $normtex. \]
+Ainsi, puisque l'aire du triangle  \(PQR\) est la moitié de cette valeur, l'aire est \( $areatex \).
 
 $PAR
 ${BBOLD}b)$EBOLD

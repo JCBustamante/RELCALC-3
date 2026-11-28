@@ -61,8 +61,8 @@ $B[0]=Vector($b1,$b2,$b3);
 
 
 $popup[0] = PopUp(
-  ["?","orthogonaux","colinéaires","ni l'un ni l'autre"],
-  "orthogonaux",
+  ["?","orthogonaux.","colinéaires.","ni l'un ni l'autre."],
+  "orthogonaux.",
 );
 
 $s2 = random(2,4) * non_zero_random(-1,1);
@@ -74,8 +74,8 @@ $c3 = $s2*$a3;
 $B[1]=Vector($c1,$c2,$c3);
 
 $popup[1] = PopUp(
-  ["?","orthogonaux","colinéaires","ni l'un ni l'autre"],
-  "colinéaires",
+  ["?","orthogonaux.","colinéaires.","ni l'un ni l'autre."],
+  "colinéaires.",
 );
 
 
@@ -89,8 +89,8 @@ $B[2]=Vector($d1,$d2,$d3);
 
 
 $popup[2] = PopUp(
-  ["?","orthogonaux","colinéaires","ni l'un ni l'autre"],
-  "ni l'un ni l'autre",
+  ["?","orthogonaux.","colinéaires.","ni l'un ni l'autre."],
+  "ni l'un ni l'autre.",
 );
 
 
@@ -110,19 +110,19 @@ $PAR
 Les vecteurs \( \mathbf{a} = $Atex \)  et 
 \( \mathbf{b} = $Btex[$slice[0]]  
  \) sont 
-  \{$popup[$slice[0]]->menu\}.
+  \{$popup[$slice[0]]->menu\}
   
   $PAR 
 Les vecteurs \( \mathbf{a} = $Atex \) et 
 \( \mathbf{c} = $Btex[$slice[1]]  
 \) sont 
 
-  \{$popup[$slice[1]]->menu\}.
+  \{$popup[$slice[1]]->menu\}
 $PAR
 Les vecteurs \( \mathbf{a} = $Atex \) et 
 \( \mathbf{d} = $Btex[$slice[2]] \) sont 
 
-  \{$popup[$slice[2]]->menu\}.
+  \{$popup[$slice[2]]->menu\}
 $BR
 END_TEXT
 Context()->normalStrings;

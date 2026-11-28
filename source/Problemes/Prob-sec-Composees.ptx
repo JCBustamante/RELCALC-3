@@ -2147,7 +2147,7 @@
     Par la règle de dérivation en chaîne,
     <md>
     <mrow>
-    &amp;\pdiff{G}{t}(\ga,s,t)
+    &amp;\pdiff{G}{t}(\gamma,s,t)
     = \pdiff{}{t} \Big[F (\gamma + s, \gamma-s, At)\Big]
     </mrow><mrow>
     &amp;=\pdiff{F}{x}(\gamma + s, \gamma-s, At)\, \pdiff{}{t}(\gamma + s)
@@ -2161,14 +2161,14 @@
     et
     <md>
     <mrow>
-    &amp;\pdiff{G}{\ga}(\ga,s,t)
-    = \pdiff{}{\ga} \Big[F (\gamma + s, \gamma-s, At)\Big]
+    &amp;\pdiff{G}{\gamma}(\gamma,s,t)
+    = \pdiff{}{\gamma} \Big[F (\gamma + s, \gamma-s, At)\Big]
     </mrow><mrow>
-    &amp;=\pdiff{F}{x}(\gamma + s, \gamma-s, At)\, \pdiff{}{\ga}(\gamma + s)
+    &amp;=\pdiff{F}{x}(\gamma + s, \gamma-s, At)\, \pdiff{}{\gamma}(\gamma + s)
     </mrow><mrow>&amp;\hskip1in
-    +\pdiff{F}{y}(\gamma + s, \gamma-s, At)\, \pdiff{}{\ga}(\gamma - s)
+    +\pdiff{F}{y}(\gamma + s, \gamma-s, At)\, \pdiff{}{\gamma}(\gamma - s)
     </mrow><mrow>&amp;\hskip1in
-    +\pdiff{F}{z}(\gamma + s, \gamma-s, At)\,\pdiff{}{\ga}(At)
+    +\pdiff{F}{z}(\gamma + s, \gamma-s, At)\,\pdiff{}{\gamma}(At)
     </mrow><mrow>
     &amp;=  \pdiff{F}{x}(\gamma + s, \gamma-s, At)
                   +\pdiff{F}{y}(\gamma + s, \gamma-s, At)
@@ -2178,7 +2178,7 @@
     et
     <md>
     <mrow>
-    &amp;\pdiff{G}{s}(\ga,s,t)
+    &amp;\pdiff{G}{s}(\gamma,s,t)
     = \pdiff{}{s} \Big[F (\gamma + s, \gamma-s, At)\Big]
     </mrow><mrow>
     &amp;=\pdiff{F}{x}(\gamma + s, \gamma-s, At)\, \pdiff{}{s}(\gamma + s)
@@ -2196,15 +2196,15 @@
     aux quatre termes des membres de droite de
     <md>
     <mrow>
-    \frac{\partial^2G}{\partial\ga^2}(\ga,s,t)
-    &amp;=\pdiff{}{\ga}\Big[\pdiff{G}{\ga}(\ga, s, t)\Big]
+    \frac{\partial^2G}{\partial\gamma^2}(\gamma,s,t)
+    &amp;=\pdiff{}{\gamma}\Big[\pdiff{G}{\gamma}(\gamma, s, t)\Big]
     </mrow><mrow>&amp;
-    =\color{red}{\pdiff{}{\ga}\Big[\pdiff{F}{x}(\gamma + s, \gamma-s, At)\Big]}
-    +\color{orange}{\pdiff{}{\ga}\Big[\pdiff{F}{y}(\gamma + s, \gamma-s, At)
+    =\color{red}{\pdiff{}{\gamma}\Big[\pdiff{F}{x}(\gamma + s, \gamma-s, At)\Big]}
+    +\color{orange}{\pdiff{}{\gamma}\Big[\pdiff{F}{y}(\gamma + s, \gamma-s, At)
                                                           \Big]}
     </mrow><mrow>
-    \frac{\partial^2G}{\partial s^2}(\ga,s,t)
-    &amp;=\pdiff{}{s}\Big[\pdiff{G}{s}(\ga, s, t)\Big]
+    \frac{\partial^2G}{\partial s^2}(\gamma,s,t)
+    &amp;=\pdiff{}{s}\Big[\pdiff{G}{s}(\gamma, s, t)\Big]
     </mrow><mrow>&amp;
     =\color{blue}{\pdiff{}{s}\Big[\pdiff{F}{x}(\gamma + s, \gamma-s, At)\Big]}
     -\color{violet}{\pdiff{}{s}\Big[\pdiff{F}{y}(\gamma + s, \gamma-s, At)
@@ -2215,7 +2215,7 @@
     (E1) et (E2), on obtient
     <md>
     <mrow>
-    &amp;\color{red}{\pdiff{}{\ga}\Big[\pdiff{F}{x}(\gamma + s, \gamma-s, At)\Big]}
+    &amp;\color{red}{\pdiff{}{\gamma}\Big[\pdiff{F}{x}(\gamma + s, \gamma-s, At)\Big]}
     </mrow><mrow>
     &amp;\hskip0.5in=\color{red}{\frac{\partial^2 F}{\partial x^2}(\gamma + s, \gamma-s, At)
     +\frac{\partial^2 F}{\partial y\partial x}(\gamma + s,  \gamma-s, At)}
@@ -2230,7 +2230,7 @@
     (E1) et (E2), on obtient
     <md>
     <mrow>
-    &amp;\color{orange}{\pdiff{}{\ga}\Big[\pdiff{F}{y}(\gamma + s, \gamma-s,At)\Big]}
+    &amp;\color{orange}{\pdiff{}{\gamma}\Big[\pdiff{F}{y}(\gamma + s, \gamma-s,At)\Big]}
     </mrow><mrow>
     &amp;\hskip0.5in=\color{orange}{\frac{\partial^2 F}{\partial x\partial y}(\gamma + s,
                                                        \gamma-s, At)
@@ -2247,7 +2247,7 @@
     Par conséquent,
     <md>
     <mrow>
-    \frac{\partial^2G}{\partial\ga^2}(\ga,s,t)
+    \frac{\partial^2G}{\partial\gamma^2}(\gamma,s,t)
     &amp;=  \color{red}{\frac{\partial^2 F}{\partial x^2}(\gamma + s, \gamma-s, At)
     +\frac{\partial^2 F}{\partial y\partial x}(\gamma + s,  \gamma-s, At)}
     </mrow><mrow>
@@ -2265,7 +2265,7 @@
     et
     <md>
     <mrow>
-    \frac{\partial^2G}{\partial s^2}(\ga,s,t)
+    \frac{\partial^2G}{\partial s^2}(\gamma,s,t)
     &amp;= \color{blue}{\frac{\partial^2 F}{\partial x^2}(\gamma + s, \gamma-s, At)
     -\frac{\partial^2 F}{\partial y\partial x}(\gamma + s, \gamma-s, At)}
     </mrow><mrow>
@@ -3752,10 +3752,10 @@
       <mrow>
       &amp;\vnabla G(1,1,-1)
       </mrow><mrow>
-      &amp;\hskip0.25in= \big[ \left(2x z^3 +\pi y\cos(\pi x)\right)\hi +\left(\sin(\pi x) +2y\right)\hj
-                 +3z^2 x^2\,\hk\big]_{(x,y,z)=(1,1,-1)}
+      &amp;\hskip0.25in= \big[ \left(2x z^3 +\pi y\cos(\pi x)\right)\vi +\left(\sin(\pi x) +2y\right)\vj
+                 +3z^2 x^2\,\vk\big]_{(x,y,z)=(1,1,-1)}
       </mrow><mrow>
-      &amp;\hskip0.25in= \left(-2-\pi\right)\hi +2\,\hj +3\,\hk
+      &amp;\hskip0.25in= \left(-2-\pi\right)\vi +2\,\vj +3\,\vk
       </mrow>
       </md>
       L'équation du plan tangent est donc

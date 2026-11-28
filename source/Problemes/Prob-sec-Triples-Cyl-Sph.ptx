@@ -3205,7 +3205,7 @@
       <m>\sqrt{x^2+y^2}\leqslant z</m> is <m>r\leqslant z</m> and
       </li>
       <li>
-      the density <m>\de=r^2</m>, and
+      the density <m>\delta=r^2</m>, and
       </li>
       <li>
       <m>\dee{V}</m> is <m>r\,\dee{r}\,\dee{\theta}\,\dee{z}</m>.
@@ -3231,7 +3231,7 @@
       <mrow>
       M &amp;=\iiint_V \rho(x,y,z)\ \dee{V}
          =\int_0^1\dee{r}\int_0^{2\pi}\dee{\theta}
-                 \int_r^{\sqrt{2-r^2}}\dee{z}\ r\overbrace{(r^2)}^{\de}
+                 \int_r^{\sqrt{2-r^2}}\dee{z}\ r\overbrace{(r^2)}^{\delta}
       </mrow><mrow>
          &amp;=\int_0^1\dee{r}\int_0^{2\pi}\dee{\theta}
                  \int_r^{\sqrt{2-r^2}}\dee{z}\ r^3
@@ -4432,7 +4432,7 @@
 
           <solution><p>
           (a)
-          In cylindrical coordinates, the density of is <m>\de=x^2+y^2=r^2</m>,
+          In cylindrical coordinates, the density of is <m>\delta=x^2+y^2=r^2</m>,
           the bottom of the solid is at <m>z=\sqrt{3x^2+3y^2}=\sqrt{3}\,r</m> and the
           top of the solid is at <m>z=\sqrt{9-x^2-y^2}=\sqrt{9-r^2}</m>.
           The top and bottom meet when
@@ -4440,7 +4440,7 @@
           \sqrt{3}\,r=\sqrt{9-r^2}\iff 3r^2=9-r^2\iff 4r^2=9\iff r=\frac{3}{2}
           </mrow></md>
           The mass is
-          <m>m=\int_0^{2\pi}\dee{\theta}\int_0^{3/2}\dee{r}\ r\int_{\sqrt{3}\,r}^{\sqrt{9-r^2}}dz\ \overbrace{r^2}^{\de}
+          <m>m=\int_0^{2\pi}\dee{\theta}\int_0^{3/2}\dee{r}\ r\int_{\sqrt{3}\,r}^{\sqrt{9-r^2}}dz\ \overbrace{r^2}^{\delta}
           </m>
           </p>
 
@@ -4450,7 +4450,7 @@
 
           <p>
           (b) In spherical coordinates, the density of is
-          <m>\de=x^2+y^2=\rho^2\sin^2\varphi</m>,
+          <m>\delta=x^2+y^2=\rho^2\sin^2\varphi</m>,
           the bottom of the solid is at
           <md><mrow>
           z=\sqrt{3}\,r\iff \rho\cos\varphi=\sqrt{3}\,\rho\sin\varphi\iff
@@ -4459,7 +4459,7 @@
           and the top of the solid is at <m>x^2+y^2+z^2=\rho^2=9</m>.
           The mass is
           <m>m=\int_0^{2\pi}\dee{\theta}\int_0^{\pi/6}\dee{\varphi}\int_0^3\dee{\rho}\ \left(\rho^2\sin\varphi\right)
-          \overbrace{\left(\rho^2\sin^2\varphi\right)}^{\de}
+          \overbrace{\left(\rho^2\sin^2\varphi\right)}^{\delta}
           </m>
           </p>
 
@@ -4487,10 +4487,11 @@
 
           <p>(c) <em>Solution 2:</em>
           As an alternate solution, we can also evaluate the integral of part (a).
-          <m>m=\int_0^{2\pi}\dee{\theta}\int_0^{3/2}\dee{r}\ r\int_{\sqrt{3}\,r}^{\sqrt{9-r^2}}dz\ r^2\cr
-          =\int_0^{2\pi}\dee{\theta}\int_0^{3/2}\dee{r}\ r^3\left(\sqrt{9-r^2}-\sqrt{3}\,r\right)\cr
-          =2\pi\int_0^{3/2}\dee{r}\ r^3\left(\sqrt{9-r^2}-\sqrt{3}\,r\right)
-          </m>
+          <md>
+          <mrow>m&amp;=\int_0^{2\pi}\dee{\theta}\int_0^{3/2}\dee{r}\ r\int_{\sqrt{3}\,r}^{\sqrt{9-r^2}}dz\ r^2</mrow>
+          <mrow>&amp;=\int_0^{2\pi}\dee{\theta}\int_0^{3/2}\dee{r}\ r^3\left(\sqrt{9-r^2}-\sqrt{3}\,r\right)</mrow>
+          <mrow>&amp;=2\pi\int_0^{3/2}\dee{r}\ r^3\left(\sqrt{9-r^2}-\sqrt{3}\,r\right)</mrow>
+          </md>
           The second term
           <md><mrow>
           -2\pi\int_0^{3/2}\dee{r}\ \sqrt{3}\,r^4=-2\pi\sqrt{3}\,\frac{r^5}{5}\bigg|_0^{3/2}

@@ -729,13 +729,13 @@ Ainsi, la courbe fait le tour de l'origine exactement une fois lorsque <m>t</m> 
 Quelque chose de particulier arrive lorsque  <m>\sin t\cos t</m> s'annule en changeant de signe, c'est-à-dire lorsque <m>t=0</m>, <m>\frac{\pi}{2}</m>, <m>\pi</m>, <m>\frac{3\pi}{2}</m>, etc. En effet, <m>\vT(t)</m> change de direction abruptement. Plus précisément,
 <md><mrow>
 \lim_{t\rightarrow 0-}\vT(t)
-&amp;= \lim_{t\rightarrow 0-} \sgn\!\left(\!\sin t\cos t\right)
+&amp;= \lim_{t\rightarrow 0-} \sgn\!\left(\!\sin t\cos t\right)\left(-\cos t\,\vi+\sin t\,\vj\right)
 </mrow><mrow>
-      \amp = \lim_{t\rightarrow 0-} \left(-\cos t\,\vi+\sin t\,\vj\right)
+      \amp = \lim_{t\rightarrow 0-} \left(\cos t\,\vi-\sin t\,\vj\right)
 =\vi,
 </mrow><mrow>
 \lim_{t\rightarrow 0+}\vT(t)
-&amp;= \lim_{t\rightarrow 0+}\sgn\!\left(\!\sin t\cos t\right)
+&amp;= \lim_{t\rightarrow 0+}\sgn\!\left(\!\sin t\cos t\right)\left(-\cos t\,\vi+\sin t\,\vj\right)
 </mrow><mrow>
       \amp =\lim_{t\rightarrow 0+}\left(-\cos t\,\vi+\sin t\,\vj\right)
 =-\vi
@@ -743,18 +743,18 @@ Quelque chose de particulier arrive lorsque  <m>\sin t\cos t</m> s'annule en cha
 et
 <md><mrow>
 \lim_{t\rightarrow \pi/2-}\vT(t)
-&amp;= \lim_{t\rightarrow \pi/2-}\sgn\!\left(\!\sin t\cos t\right)</mrow><mrow>
+&amp;= \lim_{t\rightarrow \pi/2-}\sgn\!\left(\!\sin t\cos t\right)\left(-\cos t\,\vi+\sin t\,\vj\right)</mrow><mrow>
       \amp =\lim_{t\rightarrow \pi/2-}\left(-\cos t\,\vi+\sin t\,\vj\right)
 =\vj,
 </mrow><mrow>
 \lim_{t\rightarrow \pi/2+}\vT(t)
-&amp;= \lim_{t\rightarrow \pi/2+}\sgn\!\left(\!\sin t\cos t\right)</mrow><mrow>
-      \amp = \lim_{t\rightarrow \pi/2+}\left(-\cos t\,\vi+\sin t\,\vj\right)
+&amp;= \lim_{t\rightarrow \pi/2+}\sgn\!\left(\!\sin t\cos t\right)\left(-\cos t\,\vi+\sin t\,\vj\right)</mrow><mrow>
+      \amp = \lim_{t\rightarrow \pi/2+}\left(\cos t\,\vi-\sin t\,\vj\right)
 =-\vj,
 </mrow></md>
 et ainsi de suite. Ceci trahit la présence de <em>points de rebroussement</em> dans la courbe pour <m>t=0</m>, c'est-à-dire à <m>\vr(0) = a\vi</m> et à  <m>t=\frac{\pi}{2}</m>, c'est-à-dire à <m>\vr(\frac{\pi}{2}) = a\vj</m>, et ainsi de suite. En somme, s'il est vrai que l'astroïde ressemble à un cercle, elle possède des points de rebroussement à <m>\pm a\vi</m> et à <m>\pm a\vj</m>. Voici une figure.
-</p><figure><caption>L'astroïde</caption><interactive xml:id="Astroide-rebroussement" platform="geogebra" width="100%" aspect="4:3" preview="images/GeoGebra-Statique/Astroide-statique.png"><slate xml:id="Astroide" surface="geogebra" source="GeoGebra/Astroide.ggb" aspect="4:3">
-    setSize(500, 420)
+</p><figure><caption>L'astroïde</caption><interactive xml:id="Astroide-rebroussement" platform="geogebra" width="75%" aspect="487:353" preview="images/GeoGebra-Statique/Astroide-statique.png"><slate xml:id="Astroide" surface="geogebra" source="GeoGebra/Astroide.ggb" aspect="487:353">
+    setSize(487, 353);
     enableShiftDragZoom(false);
   </slate></interactive></figure><!--
 <sidebyside width="60%">

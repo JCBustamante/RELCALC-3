@@ -13,7 +13,7 @@
     </p>
     
     <p>
-    Plus précisément, le théorème de Green, dans sa forme tangentielle, stipule que le flux d'un champ <m>\vF</m> le long d'une courbe fermée (et simple) <m>\cC</m> est égal à l'intégrale double du rotationnel de <m>\vF</m> sur la région <m>\cR</m> limitée par <m>\cC</m>. Bien entendu, certaines hypothèses sont nécessaires, tant au sujet du champ de vecteurs que de la région <m>\cR</m> et de sa frontière <m>\cC</m>.
+    Plus précisément, le théorème de Green, dans sa forme tangentielle, stipule que la circulation d'un champ <m>\vF</m> le long d'une courbe fermée (et simple) <m>\cC</m> est égal à l'intégrale double du rotationnel de <m>\vF</m> sur la région <m>\cR</m> limitée par <m>\cC</m>. Bien entendu, certaines hypothèses sont nécessaires, tant au sujet du champ de vecteurs que de la région <m>\cR</m> et de sa frontière <m>\cC</m>.
    </p>
    
    <p>
@@ -224,7 +224,7 @@
   </md>
   on procède de la même façon, mais en exprimant l'intégrale double de départ comme une intégrale itérée dans l'autre ordre d'intégration :
   <md><mrow>
-    \iint_{\cR} \pdiff{Q}{x} \, \dee{A} = \int_{c}^d \int_{\psi_1(y)}^{\psi_2(y)} Q(x,y)\, \dee{x}\, \dee{y}.
+    \iint_{\cR} \pdiff{Q}{x} \, \dee{A} = \int_{c}^d \int_{\psi_1(y)}^{\psi_2(y)} \pdiff{Q}{x}(x,y)\, \dee{x}\, \dee{y}.
   </mrow></md>
   </p>
         <p>Le résultat s'obtient alors en additionnant les équations <xref ref="eq-pf-green-P"/> et <xref ref="eq-pf-green-Q"/>.
@@ -462,7 +462,7 @@
 
     <warning xml:id="warn_Green">
       <p>
-Il est important de remarquer que, dans le <xref ref="thm_Green_tgt" text="global">théorème</xref>, on exige que les composantes du champ <m>\vF</m> admettent des dérivées partielles continues en <em>chaque point de </em> <m>\cR</m>. Si ce n'est pas le cas, ne serait-ce que pour un seul point, la conclusion sera fausse. L'exemple suivant, que nous avons déjà rencontré, le montre.
+Il est important de remarquer que, dans le <xref ref="thm_Green_tgt" text="global">théorème</xref>, on exige que les composantes du champ <m>\vF</m> admettent des dérivées partielles continues en <em>chaque point de </em> <m>\cR</m>. Si ce n'est pas le cas, ne serait-ce que pour un seul point, la conclusion peut être fausse. L'exemple suivant, que nous avons déjà rencontré, le montre.
 </p>
     </warning>
     <!-- <p>

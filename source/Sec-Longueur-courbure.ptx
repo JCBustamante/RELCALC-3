@@ -10,16 +10,16 @@
   </introduction>
   <subsection xml:id="pars-Longueur-arc"><title>Longueur d'arc</title><p>Supposons pour commencer que nous avons un chemin <m>\vr : [a,b] \to \R^2</m> donné par <m>\vr(t) = x(t)\,\vi + y(t)\, \vj </m>, et tel que <m>t_1 \ne t_2 \implies \vr(t_1) \ne \vr(t_2)</m>. Cette condition assure que la trajectoire ne passe pas par le même point à deux instants différents. Nous voulons mesurer la longueur de la courbe décrite par <m>\vr</m>. Procédons avec l'idée usuelle du calcul intégral, c'est-à-dire couper, approcher, additionner puis passer à la limite pour obtenir une intégrale. Nous allons supposer que la fonction <m>\vr</m> est telle que ses composantes et leurs dérivées sont continues.
   </p><p>On commence par diviser l'intervalle <m>[a,b]</m> en <m>N</m> sous-intervalles de même longueur <m>\De t = \frac{1}{N}(b-a)</m> en posant
-  <md><mrow>\amp a= t_0  \lt t_1 \lt \cdots \lt t_N = b,</mrow><mrow> \amp t_{i+1} - t_i = \De t \text{ pour } i\in\{1,2\ldots N-1\}.</mrow></md>
-  On considère l'approximation de la courbe <m>\plan{C}</m> donnée par la ligne polygonale (brisée) reliant deux points successifs <m>\vr(t_i)</m> et <m>\vr(t_{i+1})</m>, pour <m>i</m> allant de <m>1</m> à <m>N-1</m>. La longueur de cette ligne polygonale est
-  </p><p><md> L_N = \sum_{i = 1}^N \norm{\vr(t_{i+1}) - \vr(t_i)}. </md></p><p>La formule pour le calcul de la norme nous donne
+  <md><mrow>\amp a= t_0  \lt t_1 \lt \cdots \lt t_N = b,</mrow><mrow> \amp t_{i+1} - t_i = \De t \text{ pour } i\in\{0,1,\ldots, N-1\}.</mrow></md>
+  On considère l'approximation de la courbe <m>\plan{C}</m> donnée par la ligne polygonale (brisée) reliant deux points successifs <m>\vr(t_i)</m> et <m>\vr(t_{i+1})</m>, pour <m>i</m> allant de <m>0</m> à <m>N-1</m>. La longueur de cette ligne polygonale est
+  </p><p><md> L_N = \sum_{i = 0}^{N-1} \norm{\vr(t_{i+1}) - \vr(t_i)}. </md></p><p>La formule pour le calcul de la norme nous donne
   <md>
     \norm{\vr(t_{i+1}) - \vr(t_i)} = \sqrt{ [x(t_{i+1}) - x(t_i)]^2 + [y(t_{i+1}) - y(t_i)]^2}.
   </md>
-  Si l'on suppose que les composantes de la fonction <m>\vr</m>, c'est-à-dire les fonctions <m>x</m> et <m>y</m>, sont dérivables, le théorème de la moyenne donne l'existence de <m>t_i^\ast, t_i^{\ast \ast} \in[t_1, t_{i+1}]</m> tels que
+  Si l'on suppose que les composantes de la fonction <m>\vr</m>, c'est-à-dire les fonctions <m>x</m> et <m>y</m>, sont dérivables, le théorème de la moyenne donne l'existence de <m>t_i^\ast, t_i^{\ast \ast} \in[t_i, t_{i+1}]</m> tels que
 </p><md><mrow>x(t_{i+1}) - x(t_i) \amp = x'(t_i^\ast)(t_{i+1}-t_i),</mrow><mrow>y(t_{i+1}) - y(t_i) \amp = y'(t_i^{\ast\ast})(t_{i+1}-t_i),</mrow></md>
   <p>de sorte que la longueur devient
-  <md><mrow> L_N =\sum_{i = 1}^{N-1}\norm{\vr(t_{i+1}) - \vr(t_i)} \amp = \sum_{i = 1}^{N-1}\sqrt{ [x(t_{i+1}) - x(t_i)]^2 + [y(t_{i+1}) - y(t_i)]^2} </mrow><mrow> \amp  = \sum_{i = 1}^{N-1}\sqrt{x'(t_i^\ast)^2 + y'(t_i^{\ast \ast})^2 }\Delta t.</mrow></md>
+  <md><mrow> L_N =\sum_{i = 0}^{N-1}\norm{\vr(t_{i+1}) - \vr(t_i)} \amp = \sum_{i = 0}^{N-1}\sqrt{ [x(t_{i+1}) - x(t_i)]^2 + [y(t_{i+1}) - y(t_i)]^2} </mrow><mrow> \amp  = \sum_{i = 0}^{N-1}\sqrt{x'(t_i^\ast)^2 + y'(t_i^{\ast \ast})^2 }\Delta t.</mrow></md>
   </p>
   <p>
     Lorsque <m>N</m> tend vers l'infini, la ligne polygonale approche de mieux en mieux la courbe. Ainsi, on définit la longueur du chemin comme étant la limite, si elle existe de la somme ci-haut.
@@ -36,7 +36,7 @@
     Il faut remarquer que l'expression
   
   <md>
-     \sum_{i = 1}^{N-1}\sqrt{x'(t_i^\ast)^2 + y'(t_i^{\ast \ast})^2 }\Delta t
+     \sum_{i = 0}^{N-1}\sqrt{x'(t_i^\ast)^2 + y'(t_i^{\ast \ast})^2 }\Delta t
   </md>
     n'est pas une somme de Riemann pour une intégrale, puisque les points d'évaluation sont différents.
   </p>
@@ -165,10 +165,9 @@ Utilisons maintenant le <xref ref="thm-Longueur" text="global">théorème</xref>
 </mrow><mrow>
 \vr'(t) &amp;= 12\cos(2t)\vi -12\sin(2t)\vj +5\vk
 </mrow><mrow>
-&amp;=\norm{\vr'(t)}
-=\sqrt{12^2\cos^2(2t) +12^2\sin^2(2t)+5^2}
+\norm{\vr'(t)}
+&amp;=\sqrt{12^2\cos^2(2t) +12^2\sin^2(2t)+5^2}
 = \sqrt{12^2+5^2}= 13
-</mrow><mrow>
 </mrow><mrow>
 s(\pi) &amp;= \int_{0}^\pi \norm{\vr'(t)}\, dt
           =13\pi
@@ -283,7 +282,7 @@ vector.
     <example xml:id="ex-reparam-s">
       <title>Reparamétrage naturel : segment</title>
       <statement>
-        <p>Soit <m>P(2,-2)</m> et <m>Q(6,1)</m>. Le segment de droite joignant <m>P</m> et <m>Q</m> peut être paramétré par <m>\vr(t) = \vp + t(\vq - \vp) = (1-t)\vp + t\vq</m> pour <m>t\in [0,1]</m>. Nous avons alors <m>\vr'(t) = \vq- \vp = 3\,\vi + 4\,\vj</m>, de sorte que <m>\diff{s}{t} = \norm{\vr'} = 5</m>,
+        <p>Soit <m>P(2,-2)</m> et <m>Q(6,1)</m>. Le segment de droite joignant <m>P</m> et <m>Q</m> peut être paramétré par <m>\vr(t) = \vp + t(\vq - \vp) = (1-t)\vp + t\vq</m> pour <m>t\in [0,1]</m>. Nous avons alors <m>\vr'(t) = \vq- \vp = 4\,\vi + 3\,\vj</m>, de sorte que <m>\diff{s}{t} = \norm{\vr'} = 5</m>,
     et donc 
     <md>
       s(t) = \int_0^t 5\, \dee{u} = 5t,
@@ -293,7 +292,7 @@ vector.
       ce qui permet d'obtenir <m>t(s)=s/5</m>. Nous pouvons obtenir le reparamétrage par rapport à l'abscisse curviligne :
     
     <md>
-      \vr(t(s)) = \vr(s/5) = \vp + \frac{1}{5}(\vq - \vp).
+      \vr(t(s)) = \vr(s/5) = \vp + \frac{s}{5}(\vq - \vp).
     </md>
     </p>
         <p>
@@ -363,7 +362,7 @@ Chainette
     <p>
   Si d'une part cette quantité traduit très bien le concept voulu, il est d'autre part généralement difficile de trouver le paramétrage naturel d'une courbe donnée, et les calculs peuvent être fastidieux, voire impossibles. Afin de contourner cette difficulté technique, on suppose qu'on a un paramétrage par rapport au paramètre <m>t</m> et l'on invoque la dérivation des fonctions composées pour obtenir
     <md>
-  \frac{d\vT}{ds} = \frac{d\vT}{dt}\frac{dt}{ds} =\frac{d\vT}{dt} \frac{1}{dt/ds} = \frac{d\vT}{dt} \frac{ds}{dt} = \frac{d\vT}{dt}\frac{1}{\norm{\vr'(t)}}.
+  \frac{d\vT}{ds} = \frac{d\vT}{dt}\frac{dt}{ds} =\frac{d\vT}{dt} \frac{1}{ds/dt} = \frac{d\vT}{dt}\frac{1}{\norm{\vr'(t)}}.
 </md>
     </p>
     <definition xml:id="def-Courbure">
@@ -428,8 +427,8 @@ Nous l'avons vu, la courbure est le changement de direction; or, un changement d
       <statement>
         <p> Soit <m>\vr : [a,b] \to \R^n</m> un chemin lisse. Alors, son vecteur accélération vérifie
     <md>
-      \vr''(t) = \frac{d^2s}{dt^2} \vT(t) + \left(\frac{ds}{dt}\right)^2,\ \vK(t) = v' \vT(t) + v^2 \vK(t)
-    </md>.
+      \vr''(t) = \frac{d^2s}{dt^2} \vT(t) + \left(\frac{ds}{dt}\right)^2 \vK(t) = v' \vT(t) + v^2 \vK(t).
+    </md>
     </p>
       </statement>
       <proof>
@@ -527,7 +526,7 @@ Pour la suite, supposons que nous avons affaire à des chemins dans <m>\R^3</m>,
           Par ailleurs, nous avons
         </p>
             <md>
-              <mrow> (\vv \times \va) \times \vv \amp =  v^2\ (\vT \times \vK )\times (v\vT)</mrow>
+              <mrow> (\vv \times \va) \times \vv \amp =  v^3\ (\vT \times \vK )\times (v\vT)</mrow>
               <mrow> \amp =  v^4 (\vT \times \vK) \times \vT </mrow>
               <mrow> \amp = v^4 \left[ (\vT \cdot \vT)\, \vK - (\vT \cdot \vK)\, \vT\right] </mrow>
               <mrow> \amp = v^4 \, \vK,</mrow>
@@ -581,10 +580,9 @@ Pour la suite, supposons que nous avons affaire à des chemins dans <m>\R^3</m>,
           </md>
           Comme <m>a</m> et <m>b</m> sont constantes, cette expression atteint son maximum (respectivement son minimum) lorsque le dénominateur atteint son minimum (respectivement son maximum). De plus, comme <m>v\geqslant 0</m>, les intervalles de monotonie de <m>v^3</m> sont les mêmes que ceux de <m>v^2</m>. Ainsi, il suffit d'étudier les variations de la fonction <m>c(t) = v(t)^2 = a^2 \sin^2t + b^2 \cos^2 t</m>. Nous avons
         </p>
-              <p><md><mrow>c'(t)  \amp = -2a^2 \sin t\, \cos t + 2b^2 \sin t \, \cos t</mrow><mrow> \amp = (b^2 - a^2)2\sin t\, \cos t</mrow><mrow>  \amp = (b^2-a^2) \sin 2t. </mrow></md>
+              <p><md><mrow>c'(t)  \amp = 2a^2 \sin t\, \cos t - 2b^2 \sin t \, \cos t</mrow><mrow> \amp = (a^2 - b^2)2\sin t\, \cos t</mrow><mrow>  \amp = (a^2-b^2) \sin 2t. </mrow></md>
       
-          Cette expression s'annule lorsque <m>t=0,\pi/2,\pi</m> ou <m>\pi
-        </m>. Si l'on suppose que <m>a\gt b</m>, on aura des minimums pour <m>c(t)</m>, donc des maximums pour <m>\kappa(t)</m> à <m>t=0, \pi</m>, et des maximums pour <m>c(t)</m>, donc des minimums à <m>t=\pi/2, 3\pi/2</m>. La signification géométrique est claire : l'ellipse est le plus courbée lorsqu'elle coupe l'axe des abscisses, et le moins courbée lorsqu'elle coupe l'axe des ordonnées<fn>Noter que cette situation changera si <m>b\gt a</m>.</fn>.
+          Cette expression s'annule lorsque <m>t=0,\pi/2,\pi</m> ou <m>3\pi/2</m>. Si l'on suppose que <m>a\gt b</m>, on aura des minimums pour <m>c(t)</m>, donc des maximums pour <m>\kappa(t)</m> à <m>t=0, \pi</m>, et des maximums pour <m>c(t)</m>, donc des minimums à <m>t=\pi/2, 3\pi/2</m>. La signification géométrique est claire : l'ellipse est le plus courbée lorsqu'elle coupe l'axe des abscisses, et le moins courbée lorsqu'elle coupe l'axe des ordonnées<fn>Noter que cette situation changera si <m>b\gt a</m>.</fn>.
         </p>
             </li>
             <li>
@@ -603,9 +601,9 @@ Pour la suite, supposons que nous avons affaire à des chemins dans <m>\R^3</m>,
         </p>
         <figure>
           <caption>L'ellipse <m>\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1</m>, ainsi que son vecteur courbure <m>\vK</m>, sa courbure et son cercle osculateur de centre <m>C</m>. On peut aussi voir le lieu décrit par le centre du cercle osculateur, ceci ressemble à l'astroïde.</caption>
-          <interactive xml:id="Ellipse-osculateur" platform="geogebra" width="100%" aspect="4:3" preview="images/GeoGebra-Statique/Ellipse-osculateur-statique.png">
-            <slate xml:id="Ellipse" surface="geogebra" source="GeoGebra/Ellipse-osculateur.ggb" aspect="4:3">
-      setSize(500, 420)
+          <interactive xml:id="Ellipse-osculateur" platform="geogebra" width="75%" aspect="489:347" preview="images/GeoGebra-Statique/Ellipse-osculateur-statique.png">
+            <slate xml:id="Ellipse" surface="geogebra" source="GeoGebra/Ellipse-osculateur.ggb" aspect="489:347">
+      setSize(489, 347);
       enableShiftDragZoom(false);
     </slate>
           </interactive>
@@ -622,13 +620,13 @@ Pour la suite, supposons que nous avons affaire à des chemins dans <m>\R^3</m>,
     Soit <m>\plan{C}</m> la courbe d'équation <m>y=f(x)</m>. Calculer et interpréter le vecteur courbure.
   </p>
       </statement>
-      <solution><p>On utilise la variable indépendante <m>x</m> comme paramètre, de sorte qu'on a un paramétrage de la courbe <m>\vr(t) = t\,\vi + f(t)\, \vj</m>. Ainsi, on a <m>\vv(t) = \vi + f(t)\, \vj</m> et <m>\va(t) = f''(t)\vj</m>. On calcule alors
+      <solution><p>On utilise la variable indépendante <m>x</m> comme paramètre, de sorte qu'on a un paramétrage de la courbe <m>\vr(t) = t\,\vi + f(t)\, \vj</m>. Ainsi, on a <m>\vv(t) = \vi + f'(t)\, \vj</m> et <m>\va(t) = f''(t)\vj</m>. On calcule alors
   <md>
-        \vv(t) \times \va(t) = \left|\begin{array}{ccc}\vi \amp 1 \amp 0\\ \vj \amp f'(t) \amp 0  \\ \vk \amp f''(t) \amp 0 \end{array} \right| = f''(t)\, \vk,
+        \vv(t) \times \va(t) = \left|\begin{array}{ccc}\vi \amp 1 \amp 0\\ \vj \amp f'(t) \amp f''(t)  \\ \vk \amp 0 \amp 0 \end{array} \right| = f''(t)\, \vk,
       </md>
   puis
   <md>
-        \left(\vv(t) \times \va(t)\right) \times \vv(t) = \left|\begin{array}{ccc} \vi \amp 0 \amp 1\\ \vj \amp 0 \amp f''(t) \\ \vk \amp f'(t) \amp 0   \end{array}\right| = \ctvec{-f''(t)f'(t)}{f''(t)}{0}.
+        \left(\vv(t) \times \va(t)\right) \times \vv(t) = \left|\begin{array}{ccc} \vi \amp 0 \amp 1\\ \vj \amp 0 \amp f'(t) \\ \vk \amp f''(t) \amp 0   \end{array}\right| = \ctvec{-f''(t)f'(t)}{f''(t)}{0}.
       </md>
   De plus, <m>v(t) = \sqrt{1+f'(t)^2}</m>, ce qui donne
   <md>

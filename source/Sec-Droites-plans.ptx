@@ -225,7 +225,7 @@ Si l'on suppose de plus que les composantes <m>\a, \b</m> et <m>\g</m> de <m>\vd
   </mrow></md>
   Ceci peut avoir l'air différent de notre solution précédente; nous verrons qu'il s'agit de deux équations vectorielles de la même droite. Avant, explorons une troisième méthode.
   </p>
-      <p><em>Méthode 3.</em> Nous commençons par trouver deux points sur <m>\plan{L}</m>.  Nous savons déjà que <m>(1,1,0)</m> se trouve sur notre droite. Nous pouvons penser, à partir de la figure ci-haut, que <m>(0,0,2)</m> fait partie de <m>\plan{L}</m> aussi. C'est en effet le cas, puisque  <m>(0,0,2)</m> vérifie les deux équations, <m>x+y+z=2</m> et <m>x-y=0</m>. Notons que nous aurions pu aussi trouver  <m>(0,0,2)</m> en imposant   <m>x=0</m>  et en résolvant <m>y+z=x+y+z=2</m>, <m>-y=x-y=0</m> pour  <m>z</m> et <m>y</m>. Nous avons donc un vecteur directeur pour la droite : le vecteur déplacement allant de  <m>(0,0,2)</m> à <m>(1,1,0)</m>, c'est-à-dire  <m>\left( 1-0,1-0,0-2\right) =\left( 1,1,-2\right) </m>. Puisque  <m>(0,0,2)\in \plan{L}</m> et que <m>\rvt{1}{1}{-1} </m> est un vecteur directeur, nous obtenons l'équation
+      <p><em>Méthode 3.</em> Nous commençons par trouver deux points sur <m>\plan{L}</m>.  Nous savons déjà que <m>(1,1,0)</m> se trouve sur notre droite. Nous pouvons penser, à partir de la figure ci-haut, que <m>(0,0,2)</m> fait partie de <m>\plan{L}</m> aussi. C'est en effet le cas, puisque  <m>(0,0,2)</m> vérifie les deux équations, <m>x+y+z=2</m> et <m>x-y=0</m>. Notons que nous aurions pu aussi trouver  <m>(0,0,2)</m> en imposant   <m>x=0</m>  et en résolvant <m>y+z=x+y+z=2</m>, <m>-y=x-y=0</m> pour  <m>z</m> et <m>y</m>. Nous avons donc un vecteur directeur pour la droite : le vecteur déplacement allant de  <m>(0,0,2)</m> à <m>(1,1,0)</m>, c'est-à-dire  <m>\left( 1-0,1-0,0-2\right) =\left( 1,1,-2\right) </m>. Puisque  <m>(0,0,2)\in \plan{L}</m> et que <m>\rvt{1}{1}{-2} </m> est un vecteur directeur, nous obtenons l'équation
   <md><mrow>
   \rvt{x-0}{y-0}{z-2} =t\rvt{1}{1}{-2} \qquad\text{ou}\qquad
   x=t,\ y=t,\ z=2-2t.
@@ -255,7 +255,7 @@ Si l'on suppose de plus que les composantes <m>\a, \b</m> et <m>\g</m> de <m>\vd
   </p>
     </example>
     <warning xml:id="warn_line_normal">
-      <title>Une droite dans <m>\R^3</m> admet une infinité de vecteurs normaux linéairement indépendants </title>
+      <title>Une droite dans <m>\R^3</m> admet une infinité de vecteurs normaux non proportionnels entre eux</title>
       <p>Par exemple, la droite <m> \vx = \rvt{1}{1}{0} + t\rvt{1}{2}{-2}
   </m>  a comme vecteur directeur <m>\vd = \vi+2\vj-2\vk</m>. N'importe quel vecteur orthogonal à <m>\vd </m> est orthogonal à la droite. Un vecteur <m>\vn =n_1\vi +  n_2\vj + n_3\vk </m> est orthogonal à <m>\vd</m> si et seulement si
   <md>
@@ -312,7 +312,7 @@ Si l'on suppose de plus que les composantes <m>\a, \b</m> et <m>\g</m> de <m>\vd
   <ul><li>
   Choisissons un point quelconque sur <m>\plan{D}</m>, disons  <m>P</m>.
   </li><li>
-  Il est aisé de trouver le vecteur <m>\overrightarrow{PN}</m>,  c'est simplement la projection de <m>\overrightarrow{PQ}</m> (c'est-à-dire <m>\vw</m>) sur <m>\vd</m>.
+  Il est aisé de trouver le vecteur <m>\overrightarrow{PN}</m>,  c'est simplement la projection de <m>\overrightarrow{PQ}</m> (c'est-à-dire <m>\vv</m>) sur <m>\vd</m>.
   </li><li>
   Une fois que nous connaissons <m>\proj_{\vd}\,\vv</m>, nous pourrons calculer
   <md>

@@ -24,7 +24,7 @@
     <md><mrow> g(t) \amp = \underbrace{g(t_0) + g'(t_0)(t-t_0)}_{\text{Approx. linéaire}}  + \underbrace{\frac{1}{2} g''(c_t)(t-t_0)^2}_{\text{Reste}}</mrow></md>.
   </p>
     <p>
-    Si <m>g</m> est trois fois dérivable, on aura à nouveau un (autre) <m>c_t</m> entre <m>x_0</m> et <m>t</m> tel que
+    Si <m>g</m> est trois fois dérivable, on aura à nouveau un (autre) <m>c_t</m> entre <m>t_0</m> et <m>t</m> tel que
     <md><mrow> g(t) \amp = \underbrace{g(t_0) + g'(t_0)(t-t_0) +  \frac{1}{2}g''(t_0)(t-t_0)^2 }_{\text{Approx. quadratique}}  + \underbrace{\frac{1}{3!} g'''(c_t)(t-t_0)^3}_{\text{Reste}}</mrow></md>.
   </p>
     <p>
@@ -40,10 +40,10 @@
     Voyons maintenant comment obtenir les formules analogues pour les fonctions à plusieurs variables. L'idée centrale sera de considérer une telle fonction <m>f</m> et de la composer avec un chemin <m>\pmb{\g}</m>, de sorte à obtenir une fonction <m>g = f\circ \pmb{\g}</m> d'une variable à laquelle appliquer les résultats mentionnés auparavant.
   </p>
     <p>
-    Soit donc <m>\cD \subset \R^n</m> et <m>\vr_0</m> un point intérieur à <m>\cD</m> proche de <m>\vr_0</m>. Soit par ailleurs <m>{f : \cD \to \R}</m> ayant des dérivées partielles continues jusqu'à l'ordre <m>3</m>. Écrivons aussi <m>{\vr = \rvt{x_1}{\vdots\hfill}{x_m}}</m> puis <m> \vh = \vr - \vr_0 = \rvt{h_1}{\vdots\hfill}{h_n}</m>.
+    Soit donc <m>\cD \subset \R^n</m>, <m>\vr_0</m> un point intérieur à <m>\cD</m> et <m>\vr</m> un point de <m>\cD</m> proche de <m>\vr_0</m>. Soit par ailleurs <m>{f : \cD \to \R}</m> ayant des dérivées partielles continues jusqu'à l'ordre <m>3</m>. Écrivons aussi <m>{\vr = \rvt{x_1}{\vdots\hfill}{x_n}}</m> puis <m> \vh = \vr - \vr_0 = \rvt{h_1}{\vdots\hfill}{h_n}</m>.
   </p>
     <p>
-    Nous voulons une approximation de <m> f(\vr) = f(\vr_0 + \vh) </m>. Pour cela, considérons le chemin <m>\pmb{\g} : t \mapsto \vr_0 + t (\vr - \vr_0) = r_0 + t\vh</m>. Il s'agit de la droite qui relie <m>\vr_0</m> (à <m>t=0</m>) à <m>\vr_0</m> (à <m>t=1</m>). Remarquons qu'il s'agit d'un chemin de vitesse constante, à savoir <m>\pmb{\g}' = \vh</m>.
+    Nous voulons une approximation de <m> f(\vr) = f(\vr_0 + \vh) </m>. Pour cela, considérons le chemin <m>\pmb{\g} : t \mapsto \vr_0 + t (\vr - \vr_0) = \vr_0 + t\vh</m>. Il s'agit de la droite qui relie <m>\vr_0</m> (à <m>t=0</m>) à <m>\vr</m> (à <m>t=1</m>). Remarquons qu'il s'agit d'un chemin de vitesse constante, à savoir <m>\pmb{\g}' = \vh</m>.
   </p>
     <p>
       Posons finalement <m>g = f \circ \pmb{\g} : t \mapsto f(\pmb{\g}(t)) = f(\vr_0 + t\vh)</m>. Alors, l'approximation de Taylor de <m>g</m> autour de <m>t_0 = 0</m> permet d'obtenir, pour <m>t=1</m>,
@@ -58,7 +58,7 @@
   </p>
     <p>
       Par ailleurs,
-      <md><mrow>g'(t) \amp = \vD (f\circ \pmb{\g})(t) = \vD f(\pmb{\g}(t) \pmb{\g}'(t) = \sum_{j\,=\,1}^n \pdiff{f}{x_j}(\pmb{\g}(t)) \vh </mrow><mrow> \amp = \sum_{j\,=\,1}^n  \pdiff{f}{x_j}(\vr_0 + t\vh) h_j  </mrow></md>.
+      <md><mrow>g'(t) \amp = \vD (f\circ \pmb{\g})(t) = \vD f(\pmb{\g}(t))\, \pmb{\g}'(t) = \sum_{j\,=\,1}^n \pdiff{f}{x_j}(\pmb{\g}(t))\, h_j </mrow><mrow> \amp = \sum_{j\,=\,1}^n  \pdiff{f}{x_j}(\vr_0 + t\vh) h_j  </mrow></md>.
       En particulier,
       <md><mrow>
         g'(0) = \vD f(\vr_0) \vh = \sum_{j\,=\,1}^n \pdiff{f}{x_j}(\vr_0) h_j
@@ -125,7 +125,7 @@
 </p>
     <definition xml:id="def-Hessienne">
       <statement>
-        <p>Soit <m>f : \cD \to \R^n</m> de classe <m>C^2</m> et <m>\vr_0\in\cD</m> un point intérieur. Alors,
+        <p>Soit <m>f : \cD \to \R</m> de classe <m>C^2</m> et <m>\vr_0\in\cD</m> un point intérieur. Alors,
     <ol marker="(a)"><li><p>
           la <em>matrice hessienne de <m>f</m> en <m>\vr_0</m></em> est la matrice
           <md><mrow>
@@ -150,7 +150,7 @@
     <definition xml:id="def-Taylor-2">
       <!-- TODO verifier structure -->
       <statement>
-        <p>Soit <m>f : \cD \to \R^n</m> de classe <m>C^2</m> et <m>\vr_0\in\cD</m> un point intérieur. Le <em>polynôme de Taylor</em> d'ordre <m>2</m> de <m>f</m> autour de <m>\vr_0</m> est
+        <p>Soit <m>f : \cD \to \R</m> de classe <m>C^2</m> et <m>\vr_0\in\cD</m> un point intérieur. Le <em>polynôme de Taylor</em> d'ordre <m>2</m> de <m>f</m> autour de <m>\vr_0</m> est
     <!-- <me>
       Q(\vr) = f(\vr_0) + \vD f(\vr_0)(\vr - \vr_0) + Hf(\vr_0)(\vr-\vr_0)
     </me> -->
@@ -169,13 +169,15 @@
      </mrow></md>.
 </p>
     <p>
-  La formule explicite pour les fonctions de trois variables est plus longue : on a les trois termes du premier ordre faisant intervenir les trois dérivées partielles, puis les six termes d'ordre 2 faisant intervenir les dérivées croisées d'ordre 3.
+  La formule explicite pour les fonctions de trois variables est plus longue : on a les trois termes du premier ordre faisant intervenir les trois dérivées partielles, puis les six termes d'ordre 2 faisant intervenir les dérivées partielles d'ordre 2.
 </p>
     <example>
       <statement>
         <p>
       Calculer l'approximation de Taylor d'ordre <m>2</m> de la fonction <m>f : (x,y) \mapsto \cos (2x -y)</m> autour de l'origine.
     </p>
+      </statement>
+      <solution>
         <p>
       On calcule
       <md><mrow>
@@ -194,9 +196,9 @@
         \vD^2 f(0,0) = \left[\begin{array}{rr}-4\amp 2 \\ 2 \amp -1\end{array} \right]
       </mrow></md>.
       Le polynôme de Taylor cherché est alors
-      <md><mrow>Q(x,y) \amp = 1 + \begin{bmatrix} 0 \amp 0 \end{bmatrix} \begin{bmatrix}x\\ y \end{bmatrix}  + \frac{1}{2} \begin{bmatrix} x \amp y \end{bmatrix} \left[\begin{array}{rr}-4\amp 2 \\ 2 \amp -1\end{array} \right]\begin{bmatrix}x\\ y \end{bmatrix}  </mrow><mrow> \amp = 1+\frac{1}{2}(-4x^2 + 4y -y^2) = 1-2x^2 +2xy -\frac{1}{2}y^2 </mrow></md>.
+      <md><mrow>Q(x,y) \amp = 1 + \begin{bmatrix} 0 \amp 0 \end{bmatrix} \begin{bmatrix}x\\ y \end{bmatrix}  + \frac{1}{2} \begin{bmatrix} x \amp y \end{bmatrix} \left[\begin{array}{rr}-4\amp 2 \\ 2 \amp -1\end{array} \right]\begin{bmatrix}x\\ y \end{bmatrix}  </mrow><mrow> \amp = 1+\frac{1}{2}(-4x^2 + 4xy -y^2) = 1-2x^2 +2xy -\frac{1}{2}y^2 </mrow></md>.
     </p>
-      </statement>
+      </solution>
     </example>
     <example xml:id="eg_approx_C">
       <p>
@@ -278,8 +280,8 @@ f_{yy}(x,y)&amp;=-9e^{2x}\sin(3y), &amp;\qquad
 de sorte que l'approximation quadratique de <m>f</m> autour de <m>(0,0)</m> est
 <md><mrow>
 f\left(x\,,\,y\right)
-&amp; \approx f(x, y)
-        +f_x(x, y) x+f_y(0, 0)y
+&amp; \approx f(0, 0)
+        +f_x(0, 0) x+f_y(0, 0)y
 </mrow><mrow>
 &amp;\hskip1in+\frac{1}{2}\bigg[f_{xx}(0, 0)x^2
               +2f_{xy}(0, 0) x y
@@ -343,10 +345,10 @@ exactement comme dans le premier calcul.
     </p>
     <proposition xml:id="prop-Borne-err-LinApp">
       <statement>
-        <p>Soit <m>f : \cD \to \R^n</m> de classe <m>C^2</m> et <m>\vr_0\in\cD</m> un point intérieur. Soit
+        <p>Soit <m>f : \cD \to \R</m> de classe <m>C^2</m> et <m>\vr_0\in\cD</m> un point intérieur. Soit
         <md><mrow>
           L(\vr) = f(\vr_0) + \vD f(\vr_0)(\vr - \vr_0)
-        </mrow></md> l'approximation linéaire de <m>f</m> autour de <m>\vR_0</m>.
+        </mrow></md> l'approximation linéaire de <m>f</m> autour de <m>\vr_0</m>.
       </p>
         <p>Si <m>M\in \R</m> est tel que <m>\left|f_{x_i\, x_j}(\vr^\ast)\right| \leqslant M </m> pour tout <m>\vr^\ast</m> sur le segment joignant <m>\vr_0</m> et <m>\vr = \vr_0 +\vh</m>, alors
       <md><mrow>
@@ -391,7 +393,7 @@ exactement comme dans le premier calcul.
            \right|
     </mrow></md>,
     où
-       <m>\pmb{\g}(c) = (x_0, y_0) +c (\De x, \De y) =  \left(1-0.002 c\,,\,1+0.0003 c\right)</m>
+       <m>\pmb{\g}(c) = (x_0, y_0) +c (\De x, \De y) =  \left(1-0.002 c\,,\,1+0.003 c\right)</m>
     pour un certain <m>0\leqslant  c\leqslant  1</m>. Pour notre fonction <m>f</m>,
     <md><mrow>
     f(x,y)&amp;=\frac{x^3}{y}, &amp;
@@ -402,7 +404,7 @@ exactement comme dans le premier calcul.
     \frac{\partial^2 f}{\partial x\partial y}(x,y)&amp;=-\frac{3 x^2}{y^2}, &amp;
     \frac{\partial^2 f}{\partial y^2}(x,y)&amp;=\frac{2 x^3}{y^3}
     </mrow></md>.
-    Nous ne savons pas ce que  <m>\pmb{\g}(c)=\left(1-0.002 c\,,\,1+0.0003 c\right)</m> vaut, mais nous savons que  <m>0\leqslant  c\leqslant  1</m>, de sorte que la composante  <m>x</m> de <m>\pmb{\g}(c)</m> est inférieure à <m>1</m> et que la composante <m>y</m> de <m>\pmb{\g}(c)</m> est plus grande que <m>1</m>. Ainsi,
+    Nous ne savons pas ce que  <m>\pmb{\g}(c)=\left(1-0.002 c\,,\,1+0.003 c\right)</m> vaut, mais nous savons que  <m>0\leqslant  c\leqslant  1</m>, de sorte que la composante  <m>x</m> de <m>\pmb{\g}(c)</m> est inférieure à <m>1</m> et que la composante <m>y</m> de <m>\pmb{\g}(c)</m> est plus grande que <m>1</m>. Ainsi,
     <md><mrow>
     \left|\frac{\partial^2 f}{\partial x^2}\left(\pmb{\g}(c)\right)\right|&amp;\leqslant 6, &amp;
     \left|\frac{\partial^2 f}{\partial x\partial y}\left(\pmb{\g}(c)\right)\right|&amp;\leqslant 3, &amp;
@@ -417,7 +419,7 @@ exactement comme dans le premier calcul.
     </mrow><mrow>
     &amp;= 0.000075
     </mrow></md>.
-    Remarquons que cette borne est large, dans le sens que nous pouvons utiliser les valeurs maximales pour chacune des dérivées secondes, à savoir <m>6,3</m> et <m>2</m>, plutôt que la même valeur <m>6</m>. En effet, cette approche donnerait plutôt
+    Remarquons que cette borne est large, dans le sens que nous pouvons utiliser les valeurs maximales pour chacune des dérivées secondes, à savoir <m>6</m>, <m>3</m> et <m>2</m>, plutôt que la même valeur <m>6</m>. En effet, cette approche donnerait plutôt
     <md><mrow>
     \text{erreur}
     &amp;\leqslant \frac{1}{2}\left[6\De x^2  +2\times 3 |\De x\,\De y| +2\De y^2\right]

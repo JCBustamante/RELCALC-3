@@ -215,7 +215,7 @@ Fig
             tangent candidat, exactement <m>L(x,y)</m>.
             C'est pourquoi on voudrait appeler le plan d'équation
             <m>z = L(x,y)</m> le
-            <term>plan tangent à la surface <m>\cS : z = f(x,y)</m> en <m>x_0,y_0,f(x_0,y_0)</m></term>.
+            <term>plan tangent à la surface <m>\cS : z = f(x,y)</m> en <m>(x_0,y_0,f(x_0,y_0))</m></term>.
             Mais, comme on vient de le voir, ceci suppose que le plan tangent
             existe réellement, c'est-à-dire que <em>tous</em> les vecteurs
             vitesse des courbes passant par ce point sur <m>\cS</m>
@@ -224,7 +224,7 @@ Fig
             Si c'est le cas, le vecteur
             <m>-f_x(x_0,y_0)\,\vi - f_y(x_0,y_0)\,\vj +\vk</m> est orthogonal à
             ce plan (et donc à <m>\cS</m> ) en <m>(x_0,y_0,f(x_0,y_0))</m>; la
-            droite passant par <m>(x_0,y_0,f(x_0,z_0))</m> et dirigée par ce
+            droite passant par <m>(x_0,y_0,f(x_0,y_0))</m> et dirigée par ce
             vecteur serait alors la
             <term>droite normale à <m>\cS</m> en ce point</term>.
         </p>
@@ -293,7 +293,7 @@ Fig
                     Montrer que <m>f_x(0,0)</m> et <m>f_y(0,0)</m> existent, et
                     calculer l'approximation linéaire de <m>f</m> en
                     <m>(0,0)</m>.
-                    Q n'est pas un véritable plan tangent à la surface
+                    Montrer que le plan <m>z=L(x,y)</m> n'est pas un véritable plan tangent à la surface
                     <m>z=f(x,y)</m>, au sens où on le voudrait.
                 </p>
             </statement>
@@ -379,7 +379,7 @@ Fig
             Plus formellement, nous devons comparer l'écart <m>|f(x) - L(x)|</m>
             à <m>|x-x_0|</m>, c'est-à-dire que nous devons considérer le rapport
             <md>
-                <mrow>\frac{|f(x) - L(x)|}{|x-x_0|} \amp  = \frac{f(x) - f(x_0) - f'(x_0)(x-x_0)}{|x-x_0|}</mrow>
+                <mrow>\frac{|f(x) - L(x)|}{|x-x_0|} \amp  = \frac{|f(x) - f(x_0) - f'(x_0)(x-x_0)|}{|x-x_0|}</mrow>
                 <mrow> \amp  = \left|\frac{f(x) - f(x_0)}{x-x_0} - f'(x_0)\right|</mrow>
             </md>.
             Mais d'après la définition de <m>f'(x_0)</m>, cette quantité tend
@@ -616,7 +616,6 @@ Fig
             <xref ref="eg_partials_DDD" text="global">exemple</xref> qu'il est
             possible d'avoir des dérivées partielles sans même avoir la
             continuité!
-            <xref ref="eg_partials_DDD" text="global">l'exemple</xref>
         </p>
 
         <p>
@@ -844,7 +843,7 @@ Fig
                 <p>
                     En effet, nous avons
                     <md>
-                        \frac{|f(\vr) - L(\vr)|}{\norm{\vr - \vZero}} = \frac{|f(\vr)|}{\norm{\vr}} = \frac{\frac{xy}{\sqrt{x^2 + y^2}}}{\sqrt{x^2 + y^2}} = \frac{xy}{x^2 + y^2}
+                        \frac{|f(\vr) - L(\vr)|}{\norm{\vr - \vZero}} = \frac{|f(\vr)|}{\norm{\vr}} = \frac{\frac{|xy|}{\sqrt{x^2 + y^2}}}{\sqrt{x^2 + y^2}} = \frac{|xy|}{x^2 + y^2}
                     </md>,
                     et cette quantité ne tend pas vers <m>0</m> lorsque
                     <m>(x,y)\to (0,0)</m>.
@@ -893,7 +892,7 @@ Fig
                 <p>
                     Soit la fonction <m>f</m> définie par
                     <md>
-                        f(x,y)=\begin{cases}
+                        f(x)=\begin{cases}
                    x^2 \sin (1/x)&amp;\text{ si } x\ne 0 \\
                           0&amp;\text{si } x=0
               \end{cases}
@@ -913,7 +912,7 @@ Fig
         <theorem xml:id="thm-Derivee">
             <statement>
                 <p>
-                    Soit <m>\cD\subseteq \R</m> et <m>f,g:\cD \to \R</m>
+                    Soit <m>\cD\subseteq \R^n</m> et <m>f,g:\cD \to \R^m</m>
                     différentiables en un point <m>\vr_0</m> à l'intérieur de
                     <m>\cD</m>.
                     Alors :
@@ -1250,7 +1249,7 @@ f(4,27,256) &amp;= (4)^{1/2} + (27)^{1/3} + (256)^{1/4} = 2+3+4 =9
 &amp;\hskip0.5in=9.0405
 </mrow>
                     </md>
-                    arrondi à <m>10^{-5}</m>.
+                    arrondi à <m>10^{-4}</m>.
                     On peut calculer avec une calculatrice ou un ordinateur que
                     la valeur à <m>10^{-5}</m> près est <m>9.03980</m>.
                 </p>
@@ -1524,7 +1523,7 @@ A(a,b,\theta) = \frac{1}{2} ab\sin\theta
                     pourcentage d'erreur <m>\veps_1,\ \veps_2</m> et
                     <m>\veps_3</m> respectivement.
                     En d'autres termes, si la valeur exacte de la variable
-                    <m>i</m> est <m>x_i</m> et que l'erreur mesurée de cette
+                    <m>i</m> est <m>x_i</m> et que la valeur mesurée de cette
                     même variable est <m>x_i+\De x_i</m>, alors
                     <md>
                         100\ \left|\frac{\De x_i}{x_i}\right|=\veps_i

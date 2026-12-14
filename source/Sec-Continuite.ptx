@@ -173,7 +173,7 @@ Voyons maintenant un exemple d'une limite qui existe.
     <example xml:id="ex-Lim-E1">
       <statement>
         <p>
-      Soit <m>f(x,y) = \frac{2x^2y}{x^2 + y^2}</m> pour <m>(x,y)\ne (0,0)</m>. À nouveau, le numérateur et le dénominateur tendent vers <m>0</m> lorsque <m>(z,y)</m> tend vers <m>(0,0)</m>. Cependant, dans ce cas, le numérateur est de degré total <m>3</m>, tandis que le dénominateur est de degré total <m>2</m>. On peut donc s'attendre à ce que <em><q>le numérateur l'emporte</q></em> et que la limite soit <m>0</m>. Par ailleurs, le diagramme des courbes de niveau et le graphe de <m>f</m> appuient ceci. Montrons que c'est effectivement le cas.
+      Soit <m>f(x,y) = \frac{2x^2y}{x^2 + y^2}</m> pour <m>(x,y)\ne (0,0)</m>. À nouveau, le numérateur et le dénominateur tendent vers <m>0</m> lorsque <m>(x,y)</m> tend vers <m>(0,0)</m>. Cependant, dans ce cas, le numérateur est de degré total <m>3</m>, tandis que le dénominateur est de degré total <m>2</m>. On peut donc s'attendre à ce que <em><q>le numérateur l'emporte</q></em> et que la limite soit <m>0</m>. Par ailleurs, le diagramme des courbes de niveau et le graphe de <m>f</m> appuient ceci. Montrons que c'est effectivement le cas.
     </p>
         <figure xml:id="Limite-E1">
           <caption>Les courbes de niveau et le graphe de <m>f(x,y)= \frac{2x^2y}{x^2 + y^2}</m> </caption>
@@ -260,7 +260,7 @@ Dans la pratique, il est fastidieux d'étudier les limites en utilisant la défi
     <theorem xml:id="thm-Sandwich">
       <title>Théorème du sandwich</title>
       <statement>
-        <p>  Soit <m>\plan{D}\subseteq \R^n</m> et <m>f,g, h:\plan{D} \to \R</m> telles que <m>\lim_{\vx \to \va}f(\vx) = L_1 = \lim_{\vx \to \va} g(\vx) </m>  et  <m>f(\vx)\leqslant h(\vx) \leqslant g(\vx)</m> pour <m>\vx \in \plan{D}</m>. Alors, <m>\lim_{\vx \to \va} h(\vx) = L</m>.
+        <p>  Soit <m>\plan{D}\subseteq \R^n</m> et <m>f,g, h:\plan{D} \to \R</m> telles que <m>\lim_{\vx \to \va}f(\vx) = L = \lim_{\vx \to \va} g(\vx) </m>  et  <m>f(\vx)\leqslant h(\vx) \leqslant g(\vx)</m> pour <m>\vx \in \plan{D}</m>. Alors, <m>\lim_{\vx \to \va} h(\vx) = L</m>.
     </p>
       </statement>
     </theorem>
@@ -302,11 +302,11 @@ Une technique utile pour l'étude de certaines limites est le passage aux coordo
 </p>
     <example xml:id="ex-Lim-E1-pol">
       <statement>
-        <p>Considérer à nouveau la fonction <m>f(x,y) = \frac{x^2y}{x^2+y^2}</m> pour <m>(x,y)\ne (0,0)</m> et étudier la limite lorsque <m>(x,y)\to (0,0)</m>. En coordonnées polaires, nous avons
+        <p>Considérer à nouveau la fonction <m>f(x,y) = \frac{2x^2y}{x^2+y^2}</m> pour <m>(x,y)\ne (0,0)</m> et étudier la limite lorsque <m>(x,y)\to (0,0)</m>. En coordonnées polaires, nous avons
     <md>
-      f(x,y) = f(r\cos \theta, r\sin \theta) = \frac{r^2 \cos^2\theta \cdot r \sin \theta}{r^2 \cos^2 \theta + r^2 \sin^2 \theta} = r \cos^2\theta \cdot  \sin\theta
+      f(x,y) = f(r\cos \theta, r\sin \theta) = \frac{2r^2 \cos^2\theta \cdot r \sin \theta}{r^2 \cos^2 \theta + r^2 \sin^2 \theta} = 2r \cos^2\theta \cdot  \sin\theta
     </md>.
-    Comme <m>|r \cos^2 \theta \sin \theta | \leqslant r</m> et que <m>r \to 0</m> lorsque <m>(x,y) \to (0,0)</m>, nous retrouvons le fait que <m>f(x,y) \longrightarrow 0</m> lorsque <m>(x,y) \to (0,0)</m>.
+    Comme <m>|2r \cos^2 \theta \sin \theta | \leqslant 2r</m> et que <m>r \to 0</m> lorsque <m>(x,y) \to (0,0)</m>, nous retrouvons le fait que <m>f(x,y) \longrightarrow 0</m> lorsque <m>(x,y) \to (0,0)</m>.
 
 
     </p>
@@ -321,7 +321,7 @@ Une technique utile pour l'étude de certaines limites est le passage aux coordo
     Cette fois, la valeur de <m>f</m> est indépendante de <m>r</m>, mais est constante sur toute droite dont l'équation polaire est de la forme <m>\theta = \theta_0</m>. Ceci explique l'allure des courbes de niveau.
     </p>
         <p>
-      Comme <m>\lim_{(x,y)\to (0,0)} \cos 2\theta = \cos 2\theta</m> n'existe pas (chaque choix de <m>\theta</m> donne une limite différente), il en va de même pour <m>\lim_{(x,y)\to (0,0)}f(x,y)</m>.
+      Comme <m>\lim_{(x,y)\to (0,0)} \cos 2\theta</m> n'existe pas (chaque choix de <m>\theta</m> donne une limite différente), il en va de même pour <m>\lim_{(x,y)\to (0,0)}f(x,y)</m>.
     </p>
       </statement>
     </example>
@@ -340,7 +340,7 @@ Une technique utile pour l'étude de certaines limites est le passage aux coordo
   </p>
     <definition xml:id="def-Continuite">
       <statement>
-        <p>Soit <m>\va \in \plan{D} \subseteq\R^n</m> et <m>f:\plan{D} \to R</m>. On dit que <em><m>f</m> est continue en <m>\va</m></em> si <m>\lim_{\vx \to \va} f(\vx) = f(\va)</m>.
+        <p>Soit <m>\va \in \plan{D} \subseteq\R^n</m> et <m>f:\plan{D} \to \R</m>. On dit que <em><m>f</m> est continue en <m>\va</m></em> si <m>\lim_{\vx \to \va} f(\vx) = f(\va)</m>.
 
       Si <m>f</m> est continue en tout point de <m>\plan{D}</m>, on dit qu'elle est <em>continue sur <m>\plan{D}</m></em>.
 
@@ -438,10 +438,10 @@ Une technique utile pour l'étude de certaines limites est le passage aux coordo
     <example>
       <statement>
         <p>
-          Soit <m>\vr (t) = \cos t \, \vi + \sin t \, \vj = x(t)\,\vi + y(t)\,\vj</m> avec <m>t \in [0,2\pi]</m> un paramétrage du cercle. Il s'agit d'une fonction continue puisque chacune de ses composantes l'est. Soit de nouveau <m>g(x,y) =  \arctan\left(\frac{x+y}{x-y}\right)</m>. Afin de calculer la composition <m>f\circ \vr</m>, on doit exclure les valeurs de <m>t</m> dans <m>[0,2\pi]</m> qui font que <m>x(t) - y(t) = 0</m>. Ceci arrive seulement si <m>t\in\{ \pi/4, 5\pi/4 \}</m>.
-          Ainsi, la composition <m>f\circ \vr</m> est définie et continue sur <m>[0,2\pi] \backslash \{ \pi/4, 5\pi/4 \} </m>. Pour un tel <m>t</m>, nous avons
+          Soit <m>\vr (t) = \cos t \, \vi + \sin t \, \vj = x(t)\,\vi + y(t)\,\vj</m> avec <m>t \in [0,2\pi]</m> un paramétrage du cercle. Il s'agit d'une fonction continue puisque chacune de ses composantes l'est. Soit de nouveau <m>g(x,y) =  \arctan\left(\frac{x+y}{x-y}\right)</m>. Afin de calculer la composition <m>g\circ \vr</m>, on doit exclure les valeurs de <m>t</m> dans <m>[0,2\pi]</m> qui font que <m>x(t) - y(t) = 0</m>. Ceci arrive seulement si <m>t\in\{ \pi/4, 5\pi/4 \}</m>.
+          Ainsi, la composition <m>g\circ \vr</m> est définie et continue sur <m>[0,2\pi] \backslash \{ \pi/4, 5\pi/4 \} </m>. Pour un tel <m>t</m>, nous avons
           <md>
-            f\circ \vr (t) = \arctan\left(\frac{\cos t + \sin t}{\cos t - \sin t} \right).
+            g\circ \vr (t) = \arctan\left(\frac{\cos t + \sin t}{\cos t - \sin t} \right).
           </md>
         </p>
       </statement>

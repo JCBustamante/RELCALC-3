@@ -100,7 +100,7 @@ Pour la même raison, la dérivée directionnelle de <m>f</m> en <m>\vr_0</m> da
 D_{-\vd} f(\vr_0) = \vnabla f(\vr_0)\cdot(-\vd)\leqslant 0,
 \quad\text{ce qui donne }\quad \vnabla f(\vr_0)\cdot\vd \geqslant 0
 </mrow></md>.
-Puisque  <m>\vnabla f(\vr)\cdot\vd </m> doit être positif ou nul, et négatif ou nul, ce produit scalaire doit être nul. Ceci est vrai pour n'importe quel vecteur de direction <m>\vd</m>. En particulier, si l'on choisit <m> \vd = \vi</m>, ceci force la première composante de
+Puisque  <m>\vnabla f(\vr_0)\cdot\vd </m> doit être positif ou nul, et négatif ou nul, ce produit scalaire doit être nul. Ceci est vrai pour n'importe quel vecteur de direction <m>\vd</m>. En particulier, si l'on choisit <m> \vd = \vi</m>, ceci force la première composante de
 <m>\vnabla f(\vr_0)</m> à être nulle. Le même argument avec <m>\vd = \vj</m> (ou avec les vecteurs de base requis en dimensions supérieures) donne que toutes les composantes de <m>\vnabla f(\vr_0)</m> doivent être nulles.
 
 Nous avons établi que <m>\vnabla f(\vr_0)=\vZero</m>. Le même argument fonctionne lorsqu'on a un point de minimum local en <m>\vr_0</m>.
@@ -540,7 +540,7 @@ mais
 </li><li>
 si <m>g''(a)=0</m>, aucune conclusion ne peut être tirée sans un peu de travail supplémentaire.
 </li></ul>
-Une analyse semblable, mais passablement plus complexe, peut être faite pour les fonctions de plus de deux variables. Voyons quelques exemples qui peuvent servir comme échauffement.
+Une analyse semblable, mais passablement plus complexe, peut être faite pour les fonctions de plus d'une variable. Voyons quelques exemples qui peuvent servir comme échauffement.
 </p>
     <example xml:id="eg_maxminB">
       <title>
@@ -824,9 +824,9 @@ on obtient<fn>
       <statement>
         <p>Soit <m>\vr = (x,y)</m> et <m>\vr_0 = (x_0,y_0)</m> un point critique de <m>f</m> tel qu'il existe  <m>\e \gt 0</m> de sorte que toutes les dérivées partielles jusqu'au deuxième ordre de <m>f</m> sont continues en tout point vérifiant <m>\norm{\vr - \vr_0} \lt \e</m>.
 
-Soit <m>Hf(\vr) = \left[\begin{matrix}f_{xx}(\vr) \amp f_{xy}(\vr)\\ f_{yx}(\vr) \amp f_{yy}(\vr) \end{matrix}\right]</m> la matrice hessienne de <m>f</m>, et définissons
+Soit <m>\vD^2 f(\vr) = \left[\begin{matrix}f_{xx}(\vr) \amp f_{xy}(\vr)\\ f_{yx}(\vr) \amp f_{yy}(\vr) \end{matrix}\right]</m> la matrice hessienne de <m>f</m>, et définissons
 <md><mrow>
-D(\vr) = \det Hf(\vr)  = f_{xx}(\vr)\,f_{yy}(\vr) - f_{xy}(\vr)^2
+D(\vr) = \det \vD^2 f(\vr)  = f_{xx}(\vr)\,f_{yy}(\vr) - f_{xy}(\vr)^2
 </mrow></md>,
 que nous appelons <em>hessien de <m>f</m> en <m>\vr</m></em> (ou <em>discriminant de <m>f</m> en <m>\vr</m></em>). Alors :
 <ul><li><p>
@@ -919,7 +919,7 @@ est strictement positive pour un signe de  <m>\De x\,\De y</m> et strictement n�
   La réponse est simplement que <m>x</m> vient avant <m>y</m> dans l'ordre alphabétique. On peut aussi bien  utiliser <m>f_{yy}(\vr_0)</m>. La raison pour ceci est que si <m>D(\vr_0) \gt 0</m> (comme dans le premier point du théorème), alors, puisque <m>D(\vr_0) = f_{xx}(\vr_0)\,f_{yy}(\vr_0) - f_{xy}(\vr_0)^2 \gt 0</m>, on doit nécessairement  avoir <m>f_{xx} (\vr_0)\, f_{yy}(\vr_0) \gt 0</m>, de sorte que <m>f_{xx}(\vr_0)</m> et  <m>f_{yy}(\vr_0)</m> doivent être toutes les deux du même signe.
 </p>
     <p>
-  On peut aussi se demander pourquoi on ne peut rien conclure lorsque  <m>D(\vr_0)=0</m> et ce qui arrive dans ce cas. Le test de la dérivée seconde pour les fonctions d'une variable a été établi exactement de la même façon : on fait l'approximation par le polynôme de Taylor de degré 2 en <m>(x-x_0)</m> et <m>(y-y_0)</m>, puis on analyse le comportement du polynôme quadratique près de  <m>\vr_0 = (x_0,y_0)</m>. Pour que ceci fonctionne, les apports à <m>f(\vr) = f(x,y)</m> des termes de degré 2 en  <m>(x-x_0)</m> et <m>(y-y_0)</m> doivent être plus importants que les contributions à  <m>f(x,y)</m> des termes de degré trois ou plus en <m>(x-0)</m> et <m>(y-y_0)</m> lorsque  <m>(x-x_0)</m> et <m>(y-y_0)</m> sont petits. Si ce n'est pas le cas, par exemple lorsque les termes de la fonction <m>f(x,y)</m> qui sont de degré 2 en <m>(x-x_0)</m> et <m>(y-y_0)</m> ont des coefficients nuls, alors notre argument ne tiendra plus la route. C'est exactement ce qui arrive lorsque <m> D(\vr_0)=0</m>. Voici quelques exemples. Les fonctions
+  On peut aussi se demander pourquoi on ne peut rien conclure lorsque  <m>D(\vr_0)=0</m> et ce qui arrive dans ce cas. Le test de la dérivée seconde a été établi exactement de la même façon que pour les fonctions d'une variable : on fait l'approximation par le polynôme de Taylor de degré 2 en <m>(x-x_0)</m> et <m>(y-y_0)</m>, puis on analyse le comportement du polynôme quadratique près de  <m>\vr_0 = (x_0,y_0)</m>. Pour que ceci fonctionne, les apports à <m>f(\vr) = f(x,y)</m> des termes de degré 2 en  <m>(x-x_0)</m> et <m>(y-y_0)</m> doivent être plus importants que les contributions à  <m>f(x,y)</m> des termes de degré trois ou plus en <m>(x-x_0)</m> et <m>(y-y_0)</m> lorsque  <m>(x-x_0)</m> et <m>(y-y_0)</m> sont petits. Si ce n'est pas le cas, par exemple lorsque les termes de la fonction <m>f(x,y)</m> qui sont de degré 2 en <m>(x-x_0)</m> et <m>(y-y_0)</m> ont des coefficients nuls, alors notre argument ne tiendra plus la route. C'est exactement ce qui arrive lorsque <m> D(\vr_0)=0</m>. Voici quelques exemples. Les fonctions
 <md><mrow>
 f_1(x,y)&amp;=x^4+y^4,&amp; f_2(x,y)&amp;=-x^4-y^4,
 </mrow><mrow>
@@ -1265,7 +1265,7 @@ x^3 = 2V \implies  x = \root{3}\of{2V}\quad\text{et}\quad
                    y = \frac{2V}{(2V)^{2/3}} = \root{3}\of{2V}
 </mrow></md>.
 Comme il n'y a qu'un point critique, on peut espérer qu'il donne lieu à un minimum<fn>
-  En effet, on peut utiliser le fait que <m>0 \lt x \lt \infty</m>, que <m>0 \lt y \lt \infty</m> et que <m>S\rightarrow\infty</m> lorsque <m>x\rightarrow 0</m> et <m>y\rightarrow 0</m> et lorsque <m>x\rightarrow \infty</m> et <m>y\rightarrow\infty</m> pour prouver que le seul point critique donne un minimum global.
+  En effet, on peut utiliser le fait que <m>0 \lt x \lt \infty</m>, que <m>0 \lt y \lt \infty</m> et que <m>S\rightarrow\infty</m> lorsque <m>x\rightarrow 0</m> ou <m>y\rightarrow 0</m>, ou lorsque <m>x\rightarrow \infty</m> ou <m>y\rightarrow\infty</m> pour prouver que le seul point critique donne un minimum global.
 </fn>.
 Utilisons le test de la dérivée seconde. Les dérivées partielles requises sont
 <md><mrow>

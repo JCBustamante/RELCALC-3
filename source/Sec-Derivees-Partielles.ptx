@@ -314,7 +314,7 @@ Voyons quelques exemples.
   </p>
     </example>
     <p>
-    Remarquons que cet exemple montre que l'existence des dérivées partielles n'entraîne pas la continuité, contrairement au cas des fonctions à une variable où la dérivabilité en un point entraîne la continuité. Nous pouvons examiner davantage cet exemple.
+    Remarquons que, en un point <m>(a,a)</m> avec <m>a\ne 0</m> petit, la fonction de l'exemple précédent n'est pas continue et, comme on le montrera à l'<xref ref="eg_partials_DD" text="global">exemple</xref>, elle n'y admet pas non plus de dérivées partielles. De plus, l'<xref ref="eg_partials_DDD" text="global">exemple</xref> montre que l'existence des dérivées partielles n'entraîne pas la continuité, contrairement au cas des fonctions à une variable où la dérivabilité en un point entraîne la continuité.
   </p>
     <example xml:id="eg_partials_DD">
       <title>L'<xref ref="eg_partials_D" text="global">exemple</xref> revisité</title>
@@ -757,10 +757,10 @@ Cet exemple doit venir après, une fois que la règle de la chaîne aura éte fa
   <!-- Ajout du paragraphe sur les dérivées d'ordre supérieur -->
   <subsection xml:id="pars-Ordre-superieur">
     <title>Dérivées d'ordre supérieur</title>
-    <p>Nous avons déjà observé dans les cours de calcul précédents que si <m>f(x)</m> est une fonction <m>x</m>, alors sa dérivée, <m>\diff{f}{x}(x)</m>,
+    <p>Nous avons déjà observé dans les cours de calcul précédents que si <m>f(x)</m> est une fonction de <m>x</m>, alors sa dérivée, <m>\diff{f}{x}(x)</m>,
     en est une aussi et peut donc être dérivée pour obtenir la dérivée seconde <m>\difftwo{f}{x}(x)</m>, qui peut à son tour être dérivée pour obtenir la dérivée tierce <m>f^{(3)}(x)</m>, et ainsi de suite.
     </p>
-    <p>On peut faire la même chose pour les fonctions de plus de deux variables. Si  <m>f(x,y)</m> est une fonction de  <m>x</m> et <m>y</m>, alors ses dérivées partielles  <m>\pdiff{f}{x}(x,y)</m> et <m>\pdiff{f}{y}(x,y)</m> sont aussi des fonctions de  <m>x</m> et <m>y</m>. Elles peuvent donc être dérivées par rapport à <m>x</m> et à <m>y</m>. Ainsi, il y a quatre possibles dérivées du deuxième ordre pour <m>f</m>, les voici avec les différentes notations qu'on utilise :
+    <p>On peut faire la même chose pour les fonctions de plusieurs variables. Si  <m>f(x,y)</m> est une fonction de  <m>x</m> et <m>y</m>, alors ses dérivées partielles  <m>\pdiff{f}{x}(x,y)</m> et <m>\pdiff{f}{y}(x,y)</m> sont aussi des fonctions de  <m>x</m> et <m>y</m>. Elles peuvent donc être dérivées par rapport à <m>x</m> et à <m>y</m>. Ainsi, il y a quatre possibles dérivées du deuxième ordre pour <m>f</m>, les voici avec les différentes notations qu'on utilise :
     <md alignment="alignat"><mrow>
     \pdiff{}{x}\left(\pdiff{f}{x}\right)(x,y)
        &amp;=\frac{\partial^2 f}{\partial x^2}(x,y) &amp;= f_{xx}(x,y),

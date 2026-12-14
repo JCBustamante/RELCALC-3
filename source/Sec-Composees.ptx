@@ -109,7 +109,7 @@
         <p>
           Dans cet exemple, la variable intermédiaire n'est pas donnée. Posons donc  <m>u(t)=a+ct</m> et <m>w(t) = f(a+ct) = f\left(u(t)\right)</m>. Ainsi,
           <md>
-            \diff{}{t}f(x+ct)
+            \diff{}{t}f(a+ct)
             =\diff{w}{t}(t)
             =\diff{f}{u}\left(u(t)\right)  \diff{u}{t}(t)
             =c\, f'(a+ct)
@@ -320,7 +320,7 @@
             <md>
               \pdiff{F}{t} = \pdiff{f}{x}\pdiff{x}{t} + \pdiff{f}{y}\pdiff{y}{t} = -2t \pdiff{f}{x} +2t\pdiff{f}{y}
             </md>,
-            et donc  <m>t\pdiff{F}{t} = 2ts\left( -\pdiff{f}{x} + \pdiff{f}{y}\right)</m>.
+            et donc  <m>s\pdiff{F}{t} = 2ts\left( -\pdiff{f}{x} + \pdiff{f}{y}\right)</m>.
             Il s'ensuit que
             <md>
               t\pdiff{F}{s} + s \pdiff{F}{t} = 2st\left( \pdiff{f}{x} - \pdiff{f}{y}\right) + 2st\left(-\pdiff{f}{x} + \pdiff{f}{y}\right) = 0
@@ -403,7 +403,7 @@
           <md>
             F(s,t) = \begin{bmatrix} st + \frac{1}{2}(t^2 - s^2) \\ \frac{1}{2}(t^2- s^2) \\ s^2 t^2 \end{bmatrix}.
           </md>
-          Les entrées de la troisième rangée de <m>\vD f(s,t)</m>, à savoir <m>2st^2</m> et <m>2s^2 t</m>, sont les dérivées partielles de la troisième composante de <m>F(s,t)</m>, à savoir <m>s^2 t^2</m>, par rapport aux variables <m>s</m> et <m>t</m> respectivement.
+          Les entrées de la troisième rangée de <m>\vD F(s,t)</m>, à savoir <m>2st^2</m> et <m>2s^2 t</m>, sont les dérivées partielles de la troisième composante de <m>F(s,t)</m>, à savoir <m>s^2 t^2</m>, par rapport aux variables <m>s</m> et <m>t</m> respectivement.
         </p>
       </statement>
     </example>
@@ -593,7 +593,7 @@
       </statement>
     </theorem>
     <p>
-      Comme cela a été mentionné plus haut, la preuve dépasse le cadre de ce texte. C'est le point 1 qui est délicat, mais, si l'on accepte l'existence de la fonction <m>z= z(x,y)</m>, on obtient les formules du point 2 avec la règle de la chaîne, de la même façon que ce qui a été fait en  <xref ref="Dimpl2"/>, à savoir
+      Comme cela a été mentionné plus haut, la preuve dépasse le cadre de ce texte. C'est le point (a) qui est délicat, mais, si l'on accepte l'existence de la fonction <m>z= z(x,y)</m>, on obtient les formules du point (b) avec la règle de la chaîne, de la même façon que ce qui a été fait en  <xref ref="Dimpl2"/>, à savoir
       <md>
         0  = \pdiff{}{x}f(x,y,z(x,y)) = \pdiff{f}{x}\pdiff{x}{x} + \pdiff{f}{y}\pdiff{y}{x} + \pdiff{f}{z}\pdiff{z}{x}    = \pdiff{f}{x} + \pdiff{f}{z}\pdiff{z}{x}
       </md>,

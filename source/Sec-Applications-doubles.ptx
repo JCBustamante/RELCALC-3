@@ -258,7 +258,7 @@ Notons que si  <m>f(x,y)=F</m> est une constante, alors la moyenne pondérée de
   <subsection xml:id="pars-Masse">
     <title>Centre de gravité</title>
     <p>
-    Une application importante de la moyenne pondérée est le calcul du centre de gravité, ou centre de masse. Si un objet est supporté en son centre de gravité (dans un champ gravitationnel uniforme), il sera en parfait équilibre. Dans un cours de calcul intégral à une variable, on établit que le centre de gravité d'une tige horizontale dont la masse est distribuée uniformément et dont la densité est <m>\rho(x)</m>, avec <m>x</m> allant de <m>x=a</m> à <m>x=b</m>, se trouve à
+    Une application importante de la moyenne pondérée est le calcul du centre de gravité, ou centre de masse. Si un objet est supporté en son centre de gravité (dans un champ gravitationnel uniforme), il sera en parfait équilibre. Dans un cours de calcul intégral à une variable, on établit que le centre de gravité d'une tige horizontale de densité <m>\rho(x)</m>, avec <m>x</m> allant de <m>x=a</m> à <m>x=b</m>, se trouve à
 <md><mrow>
 \bar x = \frac{\displaystyle\int_a^b x\ \rho(x)\,\dee{x}}{\displaystyle \int_a^b \rho(x)\,\dee{x}}
 </mrow></md>.
@@ -376,7 +376,7 @@ Calculer le centroïde du quart de disque
           Nous pourrions appliquer les formules obtenues dans l'exemple précédent, mais utilisons plutôt la <xref ref="eq_centroid" text="global">formule</xref>.
         </p>
         
-        <p>L'aire du disque <m>\cD</m> est <m>\frac{1}{4}\pi a^2</m>, de sorte que nous avons
+        <p>L'aire du quart de disque <m>\cD</m> est <m>\frac{1}{4}\pi a^2</m>, de sorte que nous avons
             <md><mrow>
             \bar x =\frac{\iint_{\cD} x\,\dee{A}}
                                   {\frac{1}{4}\pi a^2},
@@ -422,7 +422,7 @@ Par symétrie, nous aurons que <m>\bar y = \bar x</m>.
   </p>
         <p>
     L'aire de <m>\cD</m> est <m>\frac{1}{4}\pi a^2</m>. Nous avons par ailleurs
-    <md><mrow>\iint_{\cD} x \dee{A} \amp = \int_0^{\pi/2} \int_0^a r\, \cos \theta\ r\, \dee{\theta}\, \dee{r} </mrow><mrow> \amp= \left(\int_0^{\pi/2} \cos \theta\ \dee{\theta}\right)\left(\int_0^a r^2 \right)  = \frac{a^3}{3}</mrow></md>.
+    <md><mrow>\iint_{\cD} x \dee{A} \amp = \int_0^{\pi/2} \int_0^a r\, \cos \theta\ r\, \dee{r}\, \dee{\theta} </mrow><mrow> \amp= \left(\int_0^{\pi/2} \cos \theta\ \dee{\theta}\right)\left(\int_0^a r^2\, \dee{r} \right)  = \frac{a^3}{3}</mrow></md>.
     Ainsi,
     <md><mrow>
     \bar x

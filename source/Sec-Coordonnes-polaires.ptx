@@ -365,7 +365,7 @@ la masse de ce sous-rectangle est essentiellement
 Afin de trouver la masse d'un quartier, par exemple celui dont l'angle (polaire) varie de <m>\theta</m> à  <m>\theta+\dee{\theta}</m>, nous additionnons simplement les masses des sous-rectangles composant ce quartier. Cela se fait en intégrant par rapport à <m>r</m>, de sa valeur inférieure, soit <m>B(\theta)</m>, jusqu'à sa valeur supérieure, soit <m>T(\theta)</m>. La masse du quartier est alors
 <md><mrow>
 \left[ \int_{B(\theta)}^{T(\theta)}
-       f\left(r\cos\theta\,\,r\sin\theta\right) r\,\dee{r}\right]\ \dee{\theta}.
+       f\left(r\cos\theta,\,r\sin\theta\right) r\,\dee{r}\right]\ \dee{\theta}.
 </mrow></md>
 </li><li>
 Finalement, afin de calculer la masse de  <m>\cR</m>, nous n'avons qu'à additionner les masses des différents quartiers, ce qui correspond à intégrer par rapport à <m>\theta</m>, de sa valeur la plus petite jusqu'à sa valeur la plus grande sur <m>\cR</m>, soit de <m>a</m> à  <m>b</m>.
@@ -458,7 +458,7 @@ où <m>\phi(\theta)\geqslant 0</m> est une fonction continue. Alors l'aire de la
               0\leqslant  r\leqslant  \sin(3\theta)}.
         </mrow></md>
       Ainsi, par la <xref ref="eq_polar_area" text="global">formule</xref>, avec <m>a=0</m>, <m>b=\frac{\pi}{3}</m>
-        et <m>R(\theta) =\sin(3\theta)</m>,
+        et <m>\phi(\theta) =\sin(3\theta)</m>,
         <md><mrow>
         \text{Aire}(\cR)
           &amp;=\frac{1}{2} \int_0^{\frac{\pi}{3}} \sin^2(3\theta)\  \dee{\theta}
@@ -471,7 +471,7 @@ où <m>\phi(\theta)\geqslant 0</m> est une fonction continue. Alors l'aire de la
         </mrow><mrow>
           &amp;=\frac{\pi}{12}.
         </mrow></md>
-        Dans la première étape, nous avons appliqué l'identité de l'angle double <m>\cos(2\phi) = 1-2\sin^2(\phi)</m>. Sans surprise, les identités trigonométriques apparaissent souvent lorsque les coordonnées polaires sont utilisées.
+        Dans la première étape, nous avons appliqué l'identité de l'angle double <m>\cos(2\alpha) = 1-2\sin^2(\alpha)</m>. Sans surprise, les identités trigonométriques apparaissent souvent lorsque les coordonnées polaires sont utilisées. L'aire de la région bornée par la rosace à trois pétales est donc <m>3\cdot\frac{\pi}{12}=\frac{\pi}{4}</m>.
         </p>
       </solution>
     </example>
@@ -938,7 +938,7 @@ All together
 </p>
     <p>Soit <m>0\leqslant  a \lt b\leqslant  2\pi</m>. Dans l'<xref ref="eg_polar_mass" text="global">exemple</xref> et dans la preuve de la <xref ref="eq_polar_area" text="global">formule</xref>, nous avons établi la formule
 <md><mrow>
-A=\frac{1}{2}\int_a^b \phi(\theta)^2\,d\theta
+A=\frac{1}{2}\int_a^b \phi(\theta)^2\,\dee{\theta}
 </mrow></md>
 pour l'aire de la région
 <md><mrow>
@@ -965,20 +965,20 @@ pour tout <m>a\leqslant  \theta\leqslant  b</m>, c'est-à-dire que <m>\phi(\thet
 </p>
     <p>En vertu du théorème des accroissements finis,
 <md><mrow>
-\phi(\theta)-R(\theta_i^*)  = R'(c) (\theta-\theta_i^*)
+\phi(\theta)-\phi(\theta_i^*)  = \phi'(c) (\theta-\theta_i^*)
 </mrow></md>
 pour un certain <m>c \in \, ]\theta ,\ \theta_i^*[ </m>. Comme  <m>|\phi'(\theta)|\leqslant L</m>, nous avons
 <md><mrow>
-\big|\phi(\theta)-R(\theta_i^*)\big|  \leqslant L \big|\theta-\theta_i^*\big|.
+\big|\phi(\theta)-\phi(\theta_i^*)\big|  \leqslant L \big|\theta-\theta_i^*\big|.
 \tag{$*$}
 </mrow></md>
-Ceci nous dit que la différence entre  <m>\phi(\theta)</m> et <m>R(\theta_i^*)</m>
+Ceci nous dit que la différence entre  <m>\phi(\theta)</m> et <m>\phi(\theta_i^*)</m>
 ne peut pas être beaucoup plus grande que <m>\big|\theta-\theta_i^*\big|</m>.
 </p>
     <p>Sur le  <m>i^{\text{ième}}</m> sous-intervalle, le rayon <m>r=\phi(\theta)</m> prend des valeurs <m>\phi(\theta)</m> avec  <m>\theta</m> vérifiant  <m>\big|\theta-\theta_i^*\big|\leqslant\frac{1}{2}\De\theta</m>.
 En vertu de  <m>(*)</m>, toutes ces valeurs de <m>\phi(\theta)</m> se situent entre
-<m>r_i=R(\theta_i^*)-\frac{1}{2} L\De\theta</m> et
-<m>R_i=R(\theta_i^*) +\frac{1}{2} L\De\theta</m>. En conséquence, la portion de  <m>\cR</m> définie par  <m>\theta</m> dans le <m>i^{\text{ième}}</m> sous-intervalle, à savoir
+<m>r_i=\phi(\theta_i^*)-\frac{1}{2} L\De\theta</m> et
+<m>R_i=\phi(\theta_i^*) +\frac{1}{2} L\De\theta</m>. En conséquence, la portion de  <m>\cR</m> définie par  <m>\theta</m> dans le <m>i^{\text{ième}}</m> sous-intervalle, à savoir
 <md><mrow>
 \cR_i=\Set{\left(r\cos\theta,r\sin\theta\right)}
      {\theta_i^*-\half\De\theta\leqslant \theta\leqslant  \theta_i^*+\half\De\theta,
@@ -1012,57 +1012,57 @@ Nous avons donc un secteur circulaire plus petit et un autre secteur circulaire 
 Ainsi, l'aire de  <m>\cR_i</m> est bornée par
 <md><mrow>
 \frac{1}{2}\De\theta\, r_i^2
-    =\frac{1}{2}\De\theta\left[R(\theta_i^*)-\frac{1}{2} L\De\theta\right]^2
+    =\frac{1}{2}\De\theta\left[\phi(\theta_i^*)-\frac{1}{2} L\De\theta\right]^2
 \quad\text{et}\quad
 \frac{1}{2}\De\theta\, R_i^2
-    =\frac{1}{2}\De\theta\left[R(\theta_i^*)+\frac{1}{2} L\De\theta\right]^2.
+    =\frac{1}{2}\De\theta\left[\phi(\theta_i^*)+\frac{1}{2} L\De\theta\right]^2.
 </mrow></md>
 En développant
 <md><mrow>
-\left[R(\theta_i^*)\pm \frac{1}{2} L\De\theta\right]^2
-=R(\theta_i^*)^2 \pm L R(\theta_i^*)\De\theta +\frac{1}{4} L^2\De\theta^2
+\left[\phi(\theta_i^*)\pm \frac{1}{2} L\De\theta\right]^2
+=\phi(\theta_i^*)^2 \pm L \phi(\theta_i^*)\De\theta +\frac{1}{4} L^2\De\theta^2
 </mrow></md>
 et puisque <m>0\leqslant  \phi(\theta)\leqslant M</m>, nous remarquons que
 <md>
   <mrow>
-R(\theta_i^*)^2 - L M\De\theta +\frac{1}{4} L^2\De\theta^2 \amp \leqslant \left[R(\theta_i^*)\pm \frac{1}{2} L\De\theta\right]^2
+\phi(\theta_i^*)^2 - L M\De\theta +\frac{1}{4} L^2\De\theta^2 \amp \leqslant \left[\phi(\theta_i^*)\pm \frac{1}{2} L\De\theta\right]^2
 </mrow>
-<mrow> \amp \leqslant R(\theta_i^*)^2 + L M\De\theta +\frac{1}{4} L^2\De\theta^2.
+<mrow> \amp \leqslant \phi(\theta_i^*)^2 + L M\De\theta +\frac{1}{4} L^2\De\theta^2.
 </mrow>
 </md>
 Ainsi, en multipliant par  <m>\frac{\De\theta}{2}</m>, on revient à borner l'aire de <m>\cR_i</m> :
 <md alignment="alignat">
   <mrow>
-\frac{1}{2} R(\theta_i^*)^2\De\theta - \frac{1}{2} L M\De\theta^2 +\frac{1}{8} L^2\De\theta^3 \amp \leqslant\text{Aire}(\cR_i)
+\frac{1}{2} \phi(\theta_i^*)^2\De\theta - \frac{1}{2} L M\De\theta^2 +\frac{1}{8} L^2\De\theta^3 \amp \leqslant\text{Aire}(\cR_i)
 </mrow>
-<mrow> \amp \leqslant\frac{1}{2} R(\theta_i^*)^2\De\theta
+<mrow> \amp \leqslant\frac{1}{2} \phi(\theta_i^*)^2\De\theta
         + \frac{1}{2} L M\De\theta^2 +\frac{1}{8} L^2\De\theta^3.
 </mrow>
 </md>
 L'aire totale  <m>A</m> est donc bornée comme suit :
 <md>
-  <mrow> \amp \sum_{i=1}^n\left[ \frac{1}{2} R(\theta_i^*)^2\De\theta
+  <mrow> \amp \sum_{i=1}^n\left[ \frac{1}{2} \phi(\theta_i^*)^2\De\theta
     - \frac{1}{2} L M\De\theta^2 +\frac{1}{8} L^2\De\theta^3\right] 
   </mrow>
-  <mrow>  \amp \leqslant A \leqslant\sum_{i=1}^n\left[\frac{1}{2} R(\theta_i^*)^2\De\theta
+  <mrow>  \amp \leqslant A \leqslant\sum_{i=1}^n\left[\frac{1}{2} \phi(\theta_i^*)^2\De\theta
        + \frac{1}{2} L M\De\theta^2 +\frac{1}{8} L^2\De\theta^3\right],
   </mrow>
 </md>
 et
 <md alignment="alignat">
-  <mrow>\amp \frac{1}{2}\sum_{i=1}^n R(\theta_i^*)^2\De\theta- \frac{1}{2}  n L M\De\theta^2 +\frac{1}{8} n L^2\De\theta^3 \amp \leqslant A
+  <mrow>\amp \frac{1}{2}\sum_{i=1}^n \phi(\theta_i^*)^2\De\theta- \frac{1}{2}  n L M\De\theta^2 +\frac{1}{8} n L^2\De\theta^3 \amp \leqslant A
 </mrow>
-<mrow>  \leqslant \amp \frac{1}{2}\sum_{i=1}^n R(\theta_i^*)^2\De\theta + \frac{1}{2} n L M\De\theta^2 +\frac{1}{8}
+<mrow>  \leqslant \amp \frac{1}{2}\sum_{i=1}^n \phi(\theta_i^*)^2\De\theta + \frac{1}{2} n L M\De\theta^2 +\frac{1}{8}
 nL^2\De\theta^3.
 </mrow>
 </md>
 Sachant que <m>\De \theta=\frac{b-a}{n}</m>,
 <md>
-  <mrow>\amp \frac{1}{2}\sum_{i=1}^n R(\theta_i^*)^2\De\theta
+  <mrow>\amp \frac{1}{2}\sum_{i=1}^n \phi(\theta_i^*)^2\De\theta
 - \frac{ L M}{2}\frac{(b-a)^2}{n}
 +\frac{L^2}{8} \frac{(b-a)^3}{n^2} 
 </mrow>
-<mrow>  \leqslant A \amp \leqslant\frac{1}{2}\sum_{i=1}^n R(\theta_i^*)^2\De\theta
+<mrow>  \leqslant A \amp \leqslant\frac{1}{2}\sum_{i=1}^n \phi(\theta_i^*)^2\De\theta
    + \frac{ L M}{2}\frac{(b-a)^2}{n}
    + \frac{L^2}{8} \frac{(b-a)^3}{n^2}.
 </mrow>
@@ -1070,20 +1070,20 @@ Sachant que <m>\De \theta=\frac{b-a}{n}</m>,
 Maintenant, évaluons la limite lorsque  <m>n\rightarrow\infty</m>. Étant donné que
 <md><mrow>
 &amp;\lim_{n\rightarrow\infty}\left[
-   \frac{1}{2}\sum_{i=1}^n R(\theta_i^*)^2\De\theta
+   \frac{1}{2}\sum_{i=1}^n \phi(\theta_i^*)^2\De\theta
    \pm \frac{ L M}{2}\frac{(b-a)^2}{n}
    +\frac{L^2}{8} \frac{(b-a)^3}{n^2}\right]
 \cr
-&amp;\hskip1in=\frac{1}{2}\int_a^b \phi(\theta)^2\,d\theta
+&amp;\hskip1in=\frac{1}{2}\int_a^b \phi(\theta)^2\,\dee{\theta}
 \pm \lim_{n\rightarrow\infty}\frac{ L M}{2}\frac{(b-a)^2}{n}
 +\lim_{n\rightarrow\infty}\frac{L^2}{8} \frac{(b-a)^3}{n^2}
 </mrow><mrow>
-&amp;\hskip1in=\frac{1}{2}\int_a^b \phi(\theta)^2\,d\theta \qquad
+&amp;\hskip1in=\frac{1}{2}\int_a^b \phi(\theta)^2\,\dee{\theta} \qquad
 \text{(car $L, M, a$ et $b$ sont des constantes)},
 </mrow></md>
 nous avons
 <md><mrow>
-A=\frac{1}{2}\int_a^b \phi(\theta)^2\,d\theta,
+A=\frac{1}{2}\int_a^b \phi(\theta)^2\,\dee{\theta},
 </mrow></md>
 soit exactement ce que nous voulions obtenir.
 </p>

@@ -207,7 +207,7 @@ z&amp;=z
 
                 <li>
                     Lorsque nous avons effectué les coupes par les surfaces
-                    ayant <m>z</m> constant, les écarts étaient <m>\dee{x}</m>,
+                    ayant <m>z</m> constant, les écarts étaient <m>\dee{z}</m>,
                     de sorte que l'épaisseur, c'est-à-dire la longueur des
                     traits verticaux, est <m>\dee{z}</m>.
                 </li>
@@ -220,7 +220,7 @@ z&amp;=z
                     <fn>
     En fait, le rayon intérieur est <m>r</m>, mais le rayon extérieur est  <m>r+\dee{r}</m>. Cependant, l'erreur que ceci entraîne tend vers zéro lorsque  <m>\dee{r}</m>, <m>\dee{\theta}</m>, <m>\dee{z}</m> <m>\rightarrow 0</m>.
   </fn>
-                    qui sous-tend un angle <m>\theta</m> et donc ont une
+                    qui sous-tendent un angle <m>\dee{\theta}</m> et donc ont une
                     longueur <m>r\,\dee{\theta}</m>.
                     On pourra revoir la justification de la
                     <xref ref="eq_dA_polar" text="global">formule</xref>.
@@ -423,11 +423,11 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
             <statement>
                 <sidebyside widths="55% 15% 30%" valign="top">
                     <p>
-                    Trouver le moment d'inertie d'un cône circulaire droit dont
-                    l'axe coïncide avec l'axe <m>Oz</m> et dont le sommet est, à
-                    l'origine, de rayon <m>a</m>, de hauteur <m>h</m> et de
-                    densité constante <m>M</m> autour de l'axe <m>Oy</m>,
-                    illustré ci-contre.
+                    Trouver le moment d'inertie par rapport à l'axe <m>Oy</m>
+                    d'un cône circulaire droit de rayon <m>a</m>, de hauteur
+                    <m>h</m>, de masse <m>M</m> et de densité constante, dont
+                    l'axe coïncide avec l'axe <m>Oz</m> et dont le sommet est à
+                    l'origine, illustré ci-contre.
                     </p>
                     <p>
 
@@ -460,7 +460,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
                             <p>
                                 Pour chaque <m>z</m> dans cet intervalle, la
                                 section de <m>\cV</m> par un plan horizontal est
-                                un cercle de rayon <m>az/h</m>, et donc
+                                un disque de rayon <m>az/h</m>, et donc
                                 <m>\theta</m> varie entre <m>0</m> et
                                 <m>2\pi</m>, puis <m>r</m> varie entre <m>0</m>
                                 et <m>az/h</m>.
@@ -479,7 +479,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
                     <md>
                         <mrow>Vol(\cV) \amp= \iiint_{\cV}\dee{V} = \int_0^h \int_0^{2\pi}\int_0^{az/h} r\ \dee{r}\, \dee{\theta}\, \dee{z} </mrow>
                         <mrow> \amp= \int_0^h \int_0^{2\pi}\left[\frac{1}{2}r^2\right]_{r=0}^{r=az/h} \ \dee{\theta}\ \dee{z}  = \int_0^h \int_0^{2\pi} \frac{1}{2}\frac{a^2z^2}{h^2}\ \dee{\theta}\, \dee{z}</mrow>
-                        <mrow>\amp= \pi\frac{a^2}{h^2}\int_{0}^h z^2\ \dee{z} = \pi\frac{a^2}{h^3}\frac{1}{3}\left.z^3\right|_{z=0}^{z=h} = \frac{1}{3}\pi a^2 h </mrow>
+                        <mrow>\amp= \pi\frac{a^2}{h^2}\int_{0}^h z^2\ \dee{z} = \pi\frac{a^2}{h^2}\frac{1}{3}\left.z^3\right|_{z=0}^{z=h} = \frac{1}{3}\pi a^2 h </mrow>
                     </md>
                 </p>
 
@@ -521,7 +521,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
                     <md>
                         <mrow>I_\cA \amp =\iiint_\cV \overbrace{(x^2+z^2)}^{D(x,y,z)^2} \overbrace{\frac{M}{\frac{1}{3}\pi a^2h}}^{\rho(x,y,z)} \ \dee{x}\,\dee{y}\,\dee{z}
                         </mrow>
-                        <mrow> \amp;=3\frac{M}{\pi a^2h} \ \frac{1}{5}\left[
+                        <mrow> \amp =3\frac{M}{\pi a^2h} \ \frac{1}{5}\left[
       \frac{1}{4}\frac{a^4}{h^4} +\frac{a^2}{h^2}\right]\pi h^5
                         =\frac{3}{20} M\left(a^2+4h^2\right). </mrow>
                     </md>
@@ -557,7 +557,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
                 <sidebyside widths="60% 5% 35%" valign="middle">
                     <p>
                     Les coordonnées sphériques d'un point de coordonnées
-                    cartésiennes <m>(x,y,z)</m> sont <m>(r,\theta,\varphi)</m>,
+                    cartésiennes <m>(x,y,z)</m> sont <m>(\rho,\theta,\varphi)</m>,
                     définies par
                     <md>
                         <mrow>
@@ -573,7 +573,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
                         <mrow>
   \theta&amp;=\text{ angle entre l'axe $Ox$ positif }
   </mrow>
-                        <mrow> \amp\qquad \text{et la demi-droite de $(0,0,0)$ en direction de $(x,y,z)$}
+                        <mrow> \amp\qquad \text{et la demi-droite de $(0,0,0)$ à $(x,y,0)$}
   </mrow>
                     </md>.
                     </p>
@@ -646,7 +646,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
 
                 <li>
                     <m>\varphi</m> est constant, c'est-à-dire une surface où
-                    <m>z=\sqrt{x^2+y^2}\ \tan\varphi</m> avec <m>\varphi</m>
+                    <m>z=\sqrt{x^2+y^2}\ \cot\varphi</m> avec <m>\varphi</m>
                     constante (ceci ressemble à un entonnoir).
                 </li>
             </ul>
@@ -912,7 +912,7 @@ I_\cA=\iiint_\cV D(x,y,z)^2\,\rho(x,y,z)\ \dee{x}\,\dee{y}\,\dee{z}
                                 l'angle <m>\varphi</m> varie entre <m>0</m> et
                                 <m>\be</m>, puisque nous commençons au pôle nord
                                 et que nous sortons de notre crème glacée
-                                lorsque nous frappons le cylindre.
+                                lorsque nous frappons le cône.
                             </p>
                         </li>
                     </ol>

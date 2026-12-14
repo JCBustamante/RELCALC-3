@@ -289,18 +289,14 @@ Soit <m>\cR = \big\{\ (x,y)\ \big|\ c\leqslant  y\leqslant  d,\ L(y)\leqslant x\
           <ol marker="(a)">
             <li> Si <m> \cR=\big\{\ (x,y)\ \big|\ a\leqslant  x\leqslant  b,\ B(x)\leqslant y\leqslant  T(x)\ \big\},</m> où <m>B(x)</m> et <m>T(x)</m> sont des fonctions continues, et si la densité de masse dans <m>\cR</m> est donnée par <m>f(x,y)</m>, alors la masse de <m>\cR</m> est
             <md>
-              <mrow> \int_a^b \left[\int_{B(x)}^{T(x)} f\left(x,y\right)\,\dee{y}\right]\dee{x} &amp;=\int_a^b \int_{B(x)}^{T(x)} f\left(x,y\right)\,\dee{y}\,\dee{x} 
-              </mrow>
-              <mrow> &amp;=\int_a^b  \int_{B(x)}^{T(x)}  f\left(x,y\right)\,\dee{y}\, \dee{x}.
+              <mrow> \int_a^b \left[\int_{B(x)}^{T(x)} f\left(x,y\right)\,\dee{y}\right]\dee{x} &amp;=\int_a^b \int_{B(x)}^{T(x)} f\left(x,y\right)\,\dee{y}\,\dee{x}.
               </mrow>
             </md>
             </li>
             <li> Si <m> \cR = \big\{\ (x,y)\ \big|\ c\leqslant y\leqslant  d,\ L(y)\leqslant x\leqslant  R(y)\ \big\}, </m> où <m>L(y)</m> et <m>R(y)</m> sont des fonctions continues, et si la densité de masse dans  <m>\cR</m> est donnée par <m>f(x,y)</m>, alors la masse de <m>\cR</m> est
 <md><mrow>
 \int_c^d \left[\int_{L(y)}^{R(y)} f\left(x,y\right)\,\dee{x}\right]\dee{y}
-&amp;=\int_c^d \int_{L(y)}^{R(y)} f\left(x,y\right)\,\dee{x}\,\dee{y}
-</mrow><mrow>
-&amp;=\int_c^d  \int_{L(y)}^{R(y)} f\left(x,y\right) \dee{x}\,\dee{y}.
+&amp;=\int_c^d \int_{L(y)}^{R(y)} f\left(x,y\right)\,\dee{x}\,\dee{y}.
 </mrow></md>
 </li></ol>
 </p>
@@ -423,7 +419,7 @@ On a que l'intégrale intérieure est
 =\left[ xy \right]_0^{1-y}
 =y-y^2
 </mrow></md>
-puisque l'intégration par rapport à  <m>y</m> considère <m>x</m> comme une constante. Par conséquent,
+puisque l'intégration par rapport à <m>x</m> considère <m>y</m> comme une constante. Par conséquent,
 <md><mrow>
 \text{Masse} &amp;= \int_0^1   \big[y-y^2\big]\, \dee{y}\
         =\left[\frac{y^2}{2}-\frac{y^3}{3}\right]_0^1
@@ -1002,7 +998,7 @@ Ainsi, le volume total du solide recherché est
       </statement>
       <solution>
         <sidebyside widths="40% 5% 55%" valign="top">
-          <p> Cette intégrale représente le volume d'un solide commun, de sorte qu'elle peut être évaluée sans le calcul d'une intégrale. L
+          <p> Cette intégrale représente le volume d'un solide usuel, de sorte qu'elle peut être évaluée sans calculer d'intégrale. Le domaine d'intégration est le rectangle <m>\cR=\Set{(x,y)}{0\leqslant x\leqslant a,\ 0\leqslant y\leqslant 2}</m>
 et l'intégrande est <md>f(x,y) = \sqrt{a^2-x^2}</md>. 
 </p>
           <p></p>
@@ -1450,7 +1446,7 @@ Pour chaque entier positif <m>n</m>, posons l'intervalle
 <m>I_n=]\d_{n+1},\d_n]=\Set{t}{\d_{n+1} \lt t\leqslant  \d_n}</m> et posons  <m>g_n(t)</m> une fonction non négative et continue vérifiant
 <ul><li><m>g_n(t)=0</m> si <m>t \not\in  I_n</m>,
 et
-</li><li><m>\int_{I_n}g(t)\,dt=1</m>.
+</li><li><m>\int_{I_n}g_n(t)\,\dee{t}=1</m>.
 </li></ul>
 Il existe plusieurs exemples d'une telle fonction, par exemple
 <md><mrow>
@@ -1506,9 +1502,9 @@ Ainsi, pour <m>y\in I_n</m>,
 </mrow><mrow>
 &amp;=g_n(y)-g_n(y)=0.
 </mrow></md>
-Ici, nous avons utilisé à deux reprises le fait que  <m>\int_{I_m}g(t)\,dt=1</m> pour tout <m>m</m>. Ainsi,
+Ici, nous avons utilisé à deux reprises le fait que  <m>\int_{I_m}g_m(t)\,\dee{t}=1</m> pour tout <m>m</m>. Ainsi,
 <m>\int_0^1 f(x,y)\,\dee{x}=0</m> pour tout  <m>y</m>, et donc <m>\int_0^1\Big[\int_0^1
- f(x,y)\  \dee{x}\,  \dee{y}\Big]=0</m>.
+ f(x,y)\  \dee{x}\Big]\dee{y}=0</m>.
 </p>
       <p>Finalement, nous fixons un <m>x</m> tel que <m>0\leqslant  x\leqslant  1</m> et nous évaluons <m>\int_0^1 f(x,y)\ \dee{y}</m>. Cette fois, nous intégrons  <m>f</m> le long d'une droite parallèle à l'axe des ordonnées.
 

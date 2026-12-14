@@ -40,7 +40,7 @@
         </mrow></md>
         On voit immédiatement que la somme intérieure est à son tour une somme de Riemann pour une intégrale simple :
         <md><mrow>
-            \lim_{l\to \infty}\sum_{k=1}^l f(x_i^*,y_j^*,z_k^*) = \int_r^s f(x_i^*,y_j^*,z)\ \dee{z}
+            \lim_{l\to \infty}\sum_{k=1}^l f(x_i^*,y_j^*,z_k^*)\,\De z = \int_r^s f(x_i^*,y_j^*,z)\ \dee{z}
         </mrow></md>.
         Cette intégrale est une fonction de <m>x_i^*</m> et <m>y_j^*</m> seulement, disons <m>g(x_i^*,y_j^*)</m>.
     </p>
@@ -71,13 +71,13 @@
       </statement>
       <solution>
         <p>Nous avons, en vertu du <xref ref="thm-Fubini3d" text="global">théorème</xref> :
-        <md><mrow>\iiint_\cR f \, \dee{V} \amp = \int_0^1 \int_1^2\int_0^3 (xz+y^3) \ \dee{z}\, \dee{y}\, \dee{x} = \int_0^1\int_1^2 \left[\frac{1}{2}xz^2 + y^3z\right]_{z=1}^{z=3}\ \dee{y}\, \dee{x} </mrow><mrow>  \amp =  \int_0^1 \int_1^2 \left(\frac{1}{2}9x + 3y^3\right) \dee{y}\, \dee{x} = \int_0^1 \left[\frac{9}{2}xy + \frac{3}{4} y^3 \right]_{y=1}^{y=2}\ \dee{x} </mrow><mrow>  \amp =  \frac{1}{4}\left[ 9x^2 + 45x \right]_{x=0}^{x=1} = \frac{27}{2} </mrow></md>.
+        <md><mrow>\iiint_\cE f \, \dee{V} \amp = \int_0^1 \int_1^2\int_0^3 (xz+y^3) \ \dee{z}\, \dee{y}\, \dee{x} = \int_0^1\int_1^2 \left[\frac{1}{2}xz^2 + y^3z\right]_{z=0}^{z=3}\ \dee{y}\, \dee{x} </mrow><mrow>  \amp =  \int_0^1 \int_1^2 \left(\frac{1}{2}9x + 3y^3\right) \dee{y}\, \dee{x} = \int_0^1 \left[\frac{9}{2}xy + \frac{3}{4} y^4 \right]_{y=1}^{y=2}\ \dee{x} </mrow><mrow>  \amp =  \frac{1}{4}\left[ 9x^2 + 45x \right]_{x=0}^{x=1} = \frac{27}{2} </mrow></md>.
         </p>
       </solution>
       <solution>
         <p>
         Remarquons que nous aurions pu procéder autrement, non seulement pour ce qui est l'ordre d'intégration, mais aussi en analogie avec ce qui a été vu au <xref ref="thm_factorize" text="global">théorème</xref> pour les intégrales doubles. En effet, notre domaine d'intégration est un parallélépipède rectangle, alors
-        <md><mrow> \iiint_\cR f \, \dee{V} \amp = \int_0^1 \int_1^2\int_0^3 (xz+y^3) \ \dee{x}\, \dee{y}\, \dee{x}
+        <md><mrow> \iiint_\cE f \, \dee{V} \amp = \int_0^1 \int_1^2\int_0^3 (xz+y^3) \ \dee{z}\, \dee{y}\, \dee{x}
           </mrow><mrow> \amp =\left[\int_0^1 x\dee{x}\right] \left[\int_1^2 \dee{y} \right] \left[\int_0^3 z\dee{z}\right] + \left[\int_0^1 \dee{x}\right]\left[\int_1^2 y^3 \dee{y} \right]\left[\int_0^3 \dee{z}\right]   </mrow><mrow>  \amp = \frac{1}{2}\cdot 1 \cdot  \frac{9}{2} + 1\cdot \frac{15}{4}\cdot 3 = \frac{27}{2} </mrow></md>.
         </p>
       </solution>
@@ -87,7 +87,7 @@
   <subsection xml:id="pars-Triples-gen">
     <title>Régions plus générales</title>
     <p>
-    Pour considérer des régions plus générales, c'est-à-dire qui ne sont pas nécessairement des boîtes rectangulaires, mais qui sont tout de même bornées, on procède comme suit. Nous incluons cette région, disons <m>\cR</m>, dans un parallélépipède rectangle <m>\cB</m> et nous définissons une nouvelle fonction <m>\tilde{f}</m> qui coïncide avec <m>f</m> (que nous supposons continue) sur <m>\cE</m>, mais qui vaut <m>0</m> ailleurs. On définit alors
+    Pour considérer des régions plus générales, c'est-à-dire qui ne sont pas nécessairement des boîtes rectangulaires, mais qui sont tout de même bornées, on procède comme suit. Nous incluons cette région, disons <m>\cE</m>, dans un parallélépipède rectangle <m>\cB</m> et nous définissons une nouvelle fonction <m>\tilde{f}</m> qui coïncide avec <m>f</m> (que nous supposons continue) sur <m>\cE</m>, mais qui vaut <m>0</m> ailleurs. On définit alors
     <md><mrow>
         \iiint_\cE f\ \dee{V} = \iiint_\cB \tilde{f}\, \dee{V}.
     </mrow></md>
@@ -343,7 +343,7 @@
             <li>
               <p>
             Le volume est donné par
-            <md><mrow>V(\cE)  \amp = \iiint_{\cE} \, \dee{V}  = \int_{-1}^1\int_{x^2}^{1}\int_0^{1-y}\ \dee{z}\, \dee{y}\, \dee{x}</mrow><mrow> \amp = \int_{-1}^1 \int_{x^2}^1 z\Big\vert_{z=0}^{z=1-y} \dee{y}\, \dee{x} = \int_{-1}^1\int_{x^2}^1 1-y \ \dee{y}\, \dee{x}</mrow><mrow>  \amp = \int_{-1}^{1} \left.\left[ y-\frac{y^2}{2} \right]\right|_{y=x^2}^{y=1}\ \dee{x}  = \int_{-1}^1 \frac{1}{2}-x^2 + \frac{x^4}{2} \ \dee{x}</mrow><mrow>  \amp = \left.\left[\frac{x}{2} - \frac{x^2}{3}+\frac{x^5}{10} \right]\right|_{-1}^1 = \frac{8}{15}</mrow></md>.
+            <md><mrow>V(\cE)  \amp = \iiint_{\cE} \, \dee{V}  = \int_{-1}^1\int_{x^2}^{1}\int_0^{1-y}\ \dee{z}\, \dee{y}\, \dee{x}</mrow><mrow> \amp = \int_{-1}^1 \int_{x^2}^1 z\Big\vert_{z=0}^{z=1-y} \dee{y}\, \dee{x} = \int_{-1}^1\int_{x^2}^1 1-y \ \dee{y}\, \dee{x}</mrow><mrow>  \amp = \int_{-1}^{1} \left.\left[ y-\frac{y^2}{2} \right]\right|_{y=x^2}^{y=1}\ \dee{x}  = \int_{-1}^1 \frac{1}{2}-x^2 + \frac{x^4}{2} \ \dee{x}</mrow><mrow>  \amp = \left.\left[\frac{x}{2} - \frac{x^3}{3}+\frac{x^5}{10} \right]\right|_{-1}^1 = \frac{8}{15}</mrow></md>.
           </p>
             </li>
             <li>
@@ -367,12 +367,12 @@
             <ul><li><p>
                   On peut conclure sans calculs que <m>\iiint_{\cE} kxy\ \dee{V} = 0</m>. En effet, la région d'intégration est invariante sous la transformation <m>(x,y,z)\mapsto (-x,y,z)</m>. De plus, la fonction à intégrer, à savoir <m>f(x,y,z) = xy</m>, est une fonction impaire comme fonction de <m>x</m>, c'est-à-dire <m>f(-x,y,z) = -f(x,y,z)</m>.
                 </p></li><li><p>Notre deuxième intégrale doit être calculée :
-                <md><mrow>\iiint_{\cE} y \rho \ \dee{V} \amp = \int_{-1}^1 \int_{x^2}^1 \int_{0}^{1-y} k y^2 \ \dee{z}\, \dee{y}\, \dee{x}  </mrow><mrow> \amp = k\int_{-1}^1 \int_{x^2}^1 \left[y^2 z\right]_{z=0}^{z=1-y} \dee{y}\, \dee{x}</mrow><mrow>  \amp=\int_{-1}^1 \int_{x^2}^1 y^2(1-y)\ \dee{y}\, \dee{x} </mrow><mrow> \amp = k \int_{-1}^1\left[\frac{y^3}{3}- \frac{y^4}{4}\right]_{y=x^2}^{y=1}\, \dee{x}
+                <md><mrow>\iiint_{\cE} y \rho \ \dee{V} \amp = \int_{-1}^1 \int_{x^2}^1 \int_{0}^{1-y} k y^2 \ \dee{z}\, \dee{y}\, \dee{x}  </mrow><mrow> \amp = k\int_{-1}^1 \int_{x^2}^1 \left[y^2 z\right]_{z=0}^{z=1-y} \dee{y}\, \dee{x}</mrow><mrow>  \amp=k\int_{-1}^1 \int_{x^2}^1 y^2(1-y)\ \dee{y}\, \dee{x} </mrow><mrow> \amp = k \int_{-1}^1\left[\frac{y^3}{3}- \frac{y^4}{4}\right]_{y=x^2}^{y=1}\, \dee{x}
                     </mrow><mrow>  \amp =  k\int_{-1}^1 \frac{x^8}{4}-\frac{x^6}{3}+\frac{1}{12}\ \dee{x}  </mrow><mrow> \amp = k \left[\frac{x^9}{36} - \frac{x^7}{21}+\frac{x}{12}\right]_{x=-1}^{x=1}
                     </mrow><mrow>  \amp= \frac{8k}{63} </mrow></md>.
                 </p></li><li><p>De même, on calcule la troisième intégrale :
                   <md><mrow>\iiint_{\cE} z\rho \ \dee{V} \amp= \int_{-1}^1\int_{x^2}^1 \int_{0}^{1-y} k zy \ \dee{z}\, \dee{y}\, \dee{x}
-                    </mrow><mrow>  \amp= k \int_{-1}^1\int_{x^2}^1 \left[\frac{1}{2}yz^2\right]_{z=0}^{z=1-y}\ \dee{y}\, \dee{x} </mrow><mrow> \amp = k\int_{-1}^1 \int_{x^2}^1 \frac{y^3}{2}-y^2 + \frac{y}{2} \ \dee{y}\, \dee{x} </mrow><mrow>  \amp= k \int_{-1}^1 \left[\frac{y^4}{8} - \frac{y^3}{3}+ \frac{y^2}{4}\right]_{y=x^2}^{y=1}</mrow><mrow>  \amp= k \int_{-1}^1 \frac{-x^8}{8}+\frac{x^6}{3} - \frac{x^4}{4}+\frac{1}{24}\ \dee{x} </mrow><mrow>  \amp=k \left[\frac{-x^9}{72}+\frac{x^7}{21}-\frac{x^5}{20}+\frac{x}{24} \right]_{x=-1}^{x=1} = \frac{16k}{315}</mrow></md>.
+                    </mrow><mrow>  \amp= k \int_{-1}^1\int_{x^2}^1 \left[\frac{1}{2}yz^2\right]_{z=0}^{z=1-y}\ \dee{y}\, \dee{x} </mrow><mrow> \amp = k\int_{-1}^1 \int_{x^2}^1 \frac{y^3}{2}-y^2 + \frac{y}{2} \ \dee{y}\, \dee{x} </mrow><mrow>  \amp= k \int_{-1}^1 \left[\frac{y^4}{8} - \frac{y^3}{3}+ \frac{y^2}{4}\right]_{y=x^2}^{y=1}\, \dee{x}</mrow><mrow>  \amp= k \int_{-1}^1 \frac{-x^8}{8}+\frac{x^6}{3} - \frac{x^4}{4}+\frac{1}{24}\ \dee{x} </mrow><mrow>  \amp=k \left[\frac{-x^9}{72}+\frac{x^7}{21}-\frac{x^5}{20}+\frac{x}{24} \right]_{x=-1}^{x=1} = \frac{16k}{315}</mrow></md>.
                 </p></li></ul>
             Ainsi, les coordonnées du centre de masse sont
             <md><mrow>\bar x \amp= \frac{0}{M} = 0, </mrow><mrow> \bar y \amp= \frac{8k}{63}\times \frac{35}{8k} = \frac{35}{63} = \frac{5}{9},</mrow><mrow> \bar z \amp= \frac{16k}{315}\times \frac{35}{8k} = \frac{2}{9} </mrow></md>.

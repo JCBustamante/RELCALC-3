@@ -24,7 +24,7 @@
     <p>
       Remarquons que, dans la pratique, lorsque nous effectuons un changement de variables, nous partons de l'intégrale de gauche dans l'équation <xref ref="chgt-var-1"/>, puis
       <ol marker="(a)"><li><p>
-            nous établissons les limites de l'intervalle d'intégration pour la nouvelle variable <m>u</m> en commençant à <m>g(a)</m> et en terminant à <m>g(b)</m>;
+            nous établissons les limites de l'intervalle d'intégration pour la nouvelle variable <m>x</m> en commençant à <m>g(a)</m> et en terminant à <m>g(b)</m>;
           </p></li><li><p>
             nous faisons la substitution <m>g(u) \to x</m>;
           </p></li><li><p>
@@ -134,7 +134,7 @@
     </p>
     <p>
       L'image de notre région <m>\cS</m> de départ peut être approchée par le quadrilatère de <m>\vr(S_0), \vr(S_1), \vr(S_2)</m> et <m>\vr(S_3)</m>, qui est lui-même approximativement un parallélogramme, puisque
-      <md><mrow>\overrightarrow{P_0P_1} \amp= \vp_1 - \vp_0  \approx \pdiff{\vr}{u}(S_0)\De u \approx \vp_3 - \vp_2 = \overrightarrow{P_3P_2}, </mrow><mrow>\overrightarrow{P_0P_2} \amp= \vp_2 - \vp_0  \approx \pdiff{\vr}{v}(S_0)\De v \approx \vp_3 - \vp_1 = \overrightarrow{P_1P_3}  </mrow></md>.
+      <md><mrow>\overrightarrow{P_0P_1} \amp= \vp_1 - \vp_0  \approx \pdiff{\vr}{u}(S_0)\De u \approx \vp_3 - \vp_2 = \overrightarrow{P_2P_3}, </mrow><mrow>\overrightarrow{P_0P_2} \amp= \vp_2 - \vp_0  \approx \pdiff{\vr}{v}(S_0)\De v \approx \vp_3 - \vp_1 = \overrightarrow{P_1P_3}  </mrow></md>.
     </p>
     <p>
       L'aire du parallélogramme en question est la norme du produit vectoriel des vecteurs correspondant aux côtés du parallélogramme<fn>Qu'on considère comme des vecteurs de <m>\R^3</m>, en ajoutant une troisième composante nulle.</fn>. Or, nous avons
@@ -174,7 +174,7 @@
     </p>
     <p>
       Quand nous avons construit les intégrales doubles, nous avons considéré des divisions du domaine d'intégration <m>\cR</m> en rectangles pour construire les sommes de Riemann. Il se trouve que cette division peut être faite de façon plus générale, les rectangles ne sont pas nécessaires. Ici, nous allons utiliser les <m>\cR_{ij}</m> comme sous-régions. L'aire de chacune de ces régions sera notée <m>\De A_{ij}</m>. Ainsi,
-      <md><mrow>\iint_{\cR} f(x,y)\ \dee{A} \amp \approx \sum_{i=1}^m\sum_{j=1}^n f(x_i,y_j) \De A_{ij} </mrow><mrow> \amp\approx \sum_{i=1}^m \sum_{j=1}^m f(x(u_i,v_j), y(u_i, v_j))\left|\pdiff{(x,y)}{(u,v)}(u_i, v_i)\right| \De u\, \De v </mrow></md>.
+      <md><mrow>\iint_{\cR} f(x,y)\ \dee{A} \amp \approx \sum_{i=1}^m\sum_{j=1}^n f(x_i,y_j) \De A_{ij} </mrow><mrow> \amp\approx \sum_{i=1}^m \sum_{j=1}^n f(x(u_i,v_j), y(u_i, v_j))\left|\pdiff{(x,y)}{(u,v)}(u_i, v_j)\right| \De u\, \De v </mrow></md>.
       Cette double somme est une somme de Riemann pour l'intégrale
       <md><mrow>
         \iint_\cS f(\vr(u,v))\left|\pdiff{(x,y)}{(u,v)}\right| \dee{u}\, \dee{v}

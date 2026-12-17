@@ -58,11 +58,11 @@
     </input>
   </sage>
   <p>
-    Contrairement aux quadriques, une surface paramétrique n'a pas besoin d'être décrite par une équation cartésienne <m>F(x,y,z)=k</m> simple (ni donc d'être tracée avec <c>implicit_plot3d</c>), ni même d'avoir une topologie familière. Le <term>ruban de Möbius</term> en est un exemple classique : une surface qui n'a qu'un seul côté et qu'une seule courbe frontière. Avec <m>R=2</m> fixant le rayon du cercle central, une paramétrisation possible est
+    Contrairement aux quadriques, une surface paramétrique n'a pas besoin d'être décrite par une équation cartésienne <m>F(x,y,z)=k</m> simple (ni donc d'être tracée avec <c>implicit_plot3d</c>), ni même d'avoir une topologie familière. Le <term>ruban de Möbius</term> en est un exemple classique : une surface qui n'a qu'un seul côté et qu'une seule courbe de bord. Avec <m>R=2</m> fixant le rayon du cercle central, une paramétrisation possible est
     <md>
       \vr(s,t) = \Big((R+s\cos\tfrac{t}{2})\cos t,\ (R+s\cos\tfrac{t}{2})\sin t,\ s\sin\tfrac{t}{2}\Big), \qquad s\in[-1,1],\ t\in[0,2\pi].
     </md>
-    Le paramètre <m>t</m> fait le tour du cercle central, alors que <m>s</m> déplace le point transversalement, en tordant d'un demi-tour (<m>t/2</m>) au fur et à mesure que <m>t</m> parcourt <m>[0,2\pi]</m> — c'est cette torsion qui rend la surface non orientable. Le code ci-dessous trace le ruban, ainsi que sa courbe frontière (en rouge, correspondant à <m>s=-1</m>) : en la suivant, on constate qu'elle rejoint, après un tour complet en <m>t</m>, l'endroit où se trouverait <m>s=1</m> — la surface entière n'a donc qu'une seule frontière, malgré les deux valeurs extrêmes de <m>s</m>.
+    Le paramètre <m>t</m> fait le tour du cercle central, alors que <m>s</m> déplace le point transversalement, en tordant d'un demi-tour (<m>t/2</m>) au fur et à mesure que <m>t</m> parcourt <m>[0,2\pi]</m> — c'est cette torsion qui rend la surface non orientable. Le code ci-dessous trace le ruban, ainsi que sa courbe de bord (en rouge, correspondant à <m>s=-1</m>) : en la suivant, on constate qu'elle rejoint, après un tour complet en <m>t</m>, l'endroit où se trouverait <m>s=1</m> — la surface entière n'a donc qu'un seul bord, malgré les deux valeurs extrêmes de <m>s</m>.
   </p>
   <sage>
     <input>

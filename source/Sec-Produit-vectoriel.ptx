@@ -41,7 +41,7 @@
         </p></li><li><p><m>\va \times (\b\, \vb + \g\, \vc) = \b (\va\times \vb ) + \g(\va\times \vc) </m>;
         </p></li><li><p> Si <m>\va= a_1 \vi + a_2 \vj +a_3\vk</m> et <m>\vb =b_1\vi +b_2 \vj + b_3 \vk</m>, alors
         <md>
-          \va \times \vb = \left|\begin{array}{ccc}a_2 \amp a_3 \\ b_2 \amp b_3\end{array}\right|\,\vi - \begin{vmatrix}a_1 \amp a_3\\ b_1 \amp b_3\end{vmatrix}\,\vj + \begin{vmatrix}a_1 \amp b_1\\ a_2 \amp b_2\end{vmatrix}\,\vk \text{;}
+          \va \times \vb = \begin{vmatrix}a_2 \amp b_2\\ a_3 \amp b_3\end{vmatrix}\,\vi - \begin{vmatrix}a_1 \amp b_1\\ a_3 \amp b_3\end{vmatrix}\,\vj + \begin{vmatrix}a_1 \amp b_1\\ a_2 \amp b_2\end{vmatrix}\,\vk \text{;}
         </md>
         </p></li><li><p><m>\norm{\va \times \vb} = \norm{\va}\, \norm{\vb}\, \sin \theta</m>, où <m>\theta\in [0, \pi]</m> est l'angle (non orienté) formé par <m>\va</m> et <m>\vb</m>. En particulier, <m>\va</m> et <m>\vb</m> sont parallèles si et seulement si <m>\va \times \vb = \vZero</m>.
         </p></li></ol>
@@ -76,7 +76,7 @@
             <p>
             Écrivons <m>\va \times \vb = x\vi + y \vj + z \vk</m>. Nous avons alors
             <md>
-                x = \vi \cdot (\va \times \vb) = \begin{vmatrix} 1\amp a_1 \amp b_1 \\ 0 \amp a_2 \amp b_2\\ 0 \amp a_3 \amp b_3\end{vmatrix} = \begin{vmatrix} a_2 \amp a_3 \\b_2 \amp b_3\end{vmatrix}.
+                x = \vi \cdot (\va \times \vb) = \begin{vmatrix} 1\amp a_1 \amp b_1 \\ 0 \amp a_2 \amp b_2\\ 0 \amp a_3 \amp b_3\end{vmatrix} = \begin{vmatrix} a_2 \amp b_2 \\ a_3 \amp b_3\end{vmatrix}.
             </md>
             Nous montrons de la même façon les autres égalités.
           </p>

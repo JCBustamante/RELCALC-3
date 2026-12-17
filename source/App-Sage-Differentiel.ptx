@@ -6,7 +6,7 @@
   <subsection>
     <title>Fonctions de plusieurs variables</title>
     <p>
-      La figure de <xref ref="def-Fonctions-2-3-vars">l'exemple</xref>. On voit comment composer une figure, étape par étape. De plus, la commande <c>text(...)</c> sert à ajouter des annotations. Il existe d'autres façons de le faire, par exemple en utilisant les options <c>legend</c> ou <c>legend_label</c>.
+      Voici le code de la <xref ref="figure-domaine-fxy">figure</xref>. On voit comment composer une figure, étape par étape. De plus, la commande <c>text(...)</c> sert à ajouter des annotations. Il existe d'autres façons de le faire, par exemple en utilisant les options <c>legend</c> ou <c>legend_label</c>.
 
     </p>
     <sage>
@@ -63,7 +63,7 @@
       À l'intérieur de <c>Fig(...)</c>, la portion <c>color=(macouleur, colormaps.Spectral)</c> dit à SageMath d'utiliser <c>macouleur(...)</c> pour obtenir une valeur entre <m>0</m> et <m>1</m>, puis utiliser la règle <c>Spectral</c> pour assigner une couleur. 
     </p>
     <p>
-      Voici maintenant comment faire des diagrammes de courbes de niveau. C'est la fonction de <xref ref="Limite-NE2">l'exemple </xref>
+      Voici maintenant comment faire des diagrammes de courbes de niveau. C'est la fonction de la <xref ref="Limite-NE2">figure</xref>.
     </p>
     <sage>
       <input>
@@ -196,7 +196,7 @@
         </input>
     </sage>
     <p>
-        On peut aussi calculer la matrice hessienne de <m>f</m> évaluée en chacun de ces points. La commande <c>().rhs</c> extrait le terme de droite (<q><em>right-hand side</em></q>) d'une expression donnée. Il faut garder à l'esprit que les listes sont numérotées à compter de zéro.
+        On peut aussi calculer la matrice hessienne de <m>f</m> évaluée en chacun de ces points. La méthode <c>.rhs()</c> extrait le membre de droite (<q><em>right-hand side</em></q>) d'une expression donnée. Il faut garder à l'esprit que les listes sont numérotées à compter de zéro.
       </p>
     <sage>
       <input>
@@ -207,7 +207,7 @@
         </input>
     </sage>
     <p>
-        Voyons maintenant comment optimiser un problème avec contraintes, à l'aide des multiplicateurs de Lagrange. Nous nous servons du contexte de l'<xref ref="eg_LagrangeC">exemple </xref>, à savoir trouver des demi-axes de l'ellipse <m>3x^2-2xy+3y^2=4</m>. On doit maximiser la fonction <m>f(x,y) = x^2 + y^2</m>.
+        Voyons maintenant comment optimiser un problème avec contraintes, à l'aide des multiplicateurs de Lagrange. Nous nous servons du contexte de l'<xref ref="eg_LagrangeC">exemple </xref>, à savoir trouver les extrémités des demi-axes de l'ellipse <m>3x^2-2xy+3y^2=4</m>. On doit maximiser et minimiser la fonction <m>f(x,y) = x^2 + y^2</m> sur l'ellipse.
       </p>
     <p>
         Pour faire ceci avec Sage, on doit introduire une variable, <c>L</c>, qui jouera le rôle de <m>\lambda</m>. Par la suite, il s'agit de former le système d'équations et de le résoudre.

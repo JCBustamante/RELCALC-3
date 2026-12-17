@@ -360,10 +360,10 @@
       centrée à l'origine dont les asymptotes sont les axes des <m>x</m> et des <m>y</m>.
       Si <m>c \gt 0</m>, tout <m>x</m> et <m>y</m> vérifiant <m>xy=c \gt 0</m> sont de même signe.
       Donc l'hyperbole est contenue dans les premier et troisième quadrants.
-      Si <m>c \lt 0</m>, tout <m>x</m> et <m>y</m> vérifiant <m>xy=c \gt 0</m> sont de signes opposés.
+      Si <m>c \lt 0</m>, tout <m>x</m> et <m>y</m> vérifiant <m>xy=c \lt 0</m> sont de signes opposés.
       Donc l'hyperbole est contenue dans les deuxième et quatrième quadrants.
-      Si <m>c=0</m>, la courbe de niveau <m>xy=c=0</m>
-      est réduite au point <m>(0,0)</m>.
+      Si <m>c=0</m>, l'équation <m>xy=0</m> est vérifiée dès que <m>x=0</m> ou <m>y=0</m> :
+      l'ensemble de niveau est la réunion des deux axes.
       </p>
       <sidebyside width="45%">
         <image xml:id="sageplot-levelHyperbola-sol">
@@ -443,15 +443,16 @@
       </answer>
 
       <solution><p>
-       Si <m>C=0</m>, la courbe de niveau <m>f=C=0</m> est simplement la droite <m>y=0</m>.
+      Le domaine de <m>f</m> est <m>\R^2\setminus\{(0,0)\}</m>.
+      Si <m>C=0</m>, la courbe de niveau <m>f=C=0</m> est la droite <m>y=0</m>, privée de l'origine.
       Si <m>C\ne 0</m> (quel que soit le signe), on peut réécrire l'équation, <m>f(x,y)=\frac{2y}{x^2+y^2}=C</m>,
       de la courbe de niveau <m>f=C</m> comme
       <md>
       x^2-\frac{2}{C}y+y^2=0
       \iff x^2+\left(y-\frac{1}{C}\right)^2 =\frac{1}{C^2}
       </md>
-      ce qui est l'équation du cercle de rayon <m>\frac{1}{|C|}</m> centré en
-      <m>\left(0\,,\,\frac{1}{C}\right)</m>.
+      La courbe de niveau est donc le cercle de rayon <m>\frac{1}{|C|}</m> centré en
+      <m>\left(0\,,\,\frac{1}{C}\right)</m>, privé de l'origine.
       </p>
 
       <sidebyside width="35%">
@@ -460,15 +461,10 @@
 
       <p>
       <em>Remarque.</em>
-      Pour être rigoureux, la fonction <m>f(x,y)=\frac{2y}{x^2+y^2}</m>
-      n'est pas définie en <m>(x,y)=(0,0)</m>. L'énoncé aurait dû soit préciser
-      que le domaine de <m>f</m> exclut <m>(0,0)</m>, soit préciser une valeur
-      pour <m>f(0,0)</m>. En fait, il est impossible d'assigner une valeur à <m>f(0,0)</m>
+      Il est impossible d'assigner une valeur à <m>f(0,0)</m>
       de telle sorte que <m>f(x,y)</m> soit continue en <m>(0,0)</m>, car
       <m>\lim_{x\rightarrow 0}f(x,0)=0</m> alors que <m>\lim_{y\rightarrow 0}f(0,|y|)=\infty</m>.
-      Il est donc plus sensé de considérer que le domaine de <m>f</m> est <m>\R^2</m>
-      privé du point <m>(0,0)</m>. C'est pourquoi il y a un petit trou à l'origine
-      dans le croquis ci-dessus.
+      Le point exclu est marqué par un petit trou à l'origine dans le croquis ci-dessus.
       </p></solution>
     </exercise>
   </exercisegroup>
@@ -553,9 +549,9 @@
       Le côté droit est négatif pour <m>|z-1| \lt 1</m>, c'est-à-dire pour <m>0 \lt z \lt 2</m>.
       Donc aucun point de la surface n'a <m>0 \lt z \lt 2</m>. Pour toute
       valeur de <m>z</m> fixée en dehors de cet intervalle, la courbe <m>x^2 + y^2 = (z-1)^2 - 1</m>
-      est le cercle de rayon <m>\sqrt{(z-1)^2 - 1}</m> centré sur l'axe <m>z</m>.
-      Ce rayon est <m>0</m> lorsque <m>z=0,2</m> et augmente à mesure que <m>z</m> s'éloigne de
-      <m>z=0,2</m>. Pour de très grandes valeurs de <m>|z|</m>, le rayon augmente à peu près linéairement avec
+      est centrée sur l'axe <m>z</m> et de rayon <m>\sqrt{(z-1)^2 - 1}</m>. Lorsque <m>z=0</m> ou
+      <m>z=2</m>, ce rayon est nul et la section se réduit à un point. Sinon, c'est un cercle,
+      dont le rayon augmente à mesure que <m>z</m> s'éloigne de <m>z=0</m> et de <m>z=2</m>. Pour de très grandes valeurs de <m>|z|</m>, le rayon augmente à peu près linéairement avec
       <m>|z|</m>. Voici un croquis de quelques courbes de niveau.
       </p>
       <sidebyside width="45%">
@@ -564,9 +560,9 @@
       <p>
       (b)
       La surface consiste en deux piles de cercles.
-      Une pile commence avec un rayon <m>0</m> à <m>z=2</m>.
+      Une pile commence par un seul point à <m>z=2</m>, où le rayon est nul.
       Le rayon augmente lorsque <m>z</m> augmente.
-      L'autre pile commence avec un rayon <m>0</m> à <m>z=0</m>.
+      L'autre pile commence par un seul point à <m>z=0</m>.
       Le rayon augmente lorsque <m>z</m> diminue.
       Cette surface est un hyperboloïde à deux nappes. Voici deux
       croquis. Celui de gauche montre la partie de la surface dans le
@@ -613,7 +609,7 @@
     <!-- 8 -->
     <exercise>
       <statement><p>
-      Décrivez les surfaces de niveau de
+      Décrivez les ensembles de niveau de
       <ol marker = "(a)" cols = "2">
       <li> <m>f(x,y,z)=x^2+y^2+z^2</m>.
       </li>
@@ -715,20 +711,21 @@
        </sidebyside>
       <p>
       (b)
-      Le graphe est <m>z=\sqrt{x^2+y^2}</m>. Pour chaque <m>z_0\geqslant 0</m> fixé,
+      Le graphe est <m>z=\sqrt{x^2+y^2}</m>. Pour chaque <m>z_0\gt 0</m> fixé,
       l'intersection de ce graphe avec le plan horizontal <m>z=z_0</m> est le
       cercle <m>\sqrt{x^2+y^2}=z_0</m>. Ce cercle est centré sur l'axe des <m>z</m>
-      et a pour rayon <m>z_0</m>. Donc le graphe est la moitié supérieure d'un cône. C'est le
+      et a pour rayon <m>z_0</m>. Pour <m>z_0=0</m>, la section est réduite à l'origine. Donc le graphe est la moitié supérieure d'un cône. C'est le
       croquis de droite ci-dessus.
       </p>
 
       <p>(c)
-      Le graphe est <m>z=|x|+|y|</m>. Pour chaque <m>z_0\geqslant 0</m> fixé,
+      Le graphe est <m>z=|x|+|y|</m>. Pour chaque <m>z_0\gt 0</m> fixé,
       l'intersection de ce graphe avec le plan horizontal <m>z=z_0</m> est le
-      carré <m>|x|+|y|=z_0</m>. Le côté du carré avec <m>x,y\geqslant 0</m> est la droite
-      <m>x+y=z_0</m>. Le côté du carré avec <m>x\geqslant 0</m> et <m>y\leqslant 0</m> est
-      la droite <m>x-y=z_0</m>, et ainsi de suite. Les quatre coins du carré sont
-      <m>(\pm z_0,0,z_0)</m> et <m>(0, \pm z_0,z_0)</m>. Donc le graphe est une pile de carrés.
+      carré <m>|x|+|y|=z_0</m>. Le côté du carré avec <m>x,y\geqslant 0</m> est un segment
+      de la droite <m>x+y=z_0</m>. Le côté du carré avec <m>x\geqslant 0</m> et <m>y\leqslant 0</m>
+      est un segment de la droite <m>x-y=z_0</m>, et ainsi de suite. Les quatre coins du carré sont
+      <m>(\pm z_0,0,z_0)</m> et <m>(0, \pm z_0,z_0)</m>. Pour <m>z_0=0</m>, la section est réduite
+      à l'origine. Donc le graphe est une pile de carrés.
       C'est une pyramide à quatre faces renversée. La partie de la pyramide dans le
       premier octant (c'est-à-dire <m>x,y,z\geqslant 0</m>) est le croquis ci-dessous.
       </p>
@@ -842,7 +839,7 @@
       <solution><p>
       (a)
       Pour chaque <m>z_0</m> fixé, la coupe transversale <m>z=z_0</m> (parallèle au plan <m>xy</m>)
-      de cette surface est une ellipse centrée à l'origine avec
+      de cette surface est une ellipse centrée en <m>(0,0,z_0)</m> avec
       un demi-axe de longueur 2 le long de l'axe des <m>x</m> et un demi-axe de longueur
       4 le long de l'axe des <m>y</m>. Il s'agit donc d'un cylindre elliptique parallèle à l'axe des <m>z</m>.
       Voici un croquis de la partie de la surface au-dessus du plan <m>xy</m>.
@@ -875,9 +872,9 @@
          </sidebyside>
       <p>
       (d)
-      Pour chaque <m>y_0</m> fixé, la coupe transversale <m>y=x_0</m> (parallèle au plan <m>xz</m>)
-      est un cercle de rayon <m>|y|</m> centré sur l'axe des <m>y</m>. Lorsque <m>y_0=0</m>, le rayon
-      est <m>0</m>. En s'éloignant du plan <m>xz</m>, dans une direction ou l'autre,
+      Pour chaque <m>y_0\ne 0</m> fixé, la coupe transversale <m>y=y_0</m> (parallèle au plan <m>xz</m>)
+      est un cercle de rayon <m>|y_0|</m> centré sur l'axe des <m>y</m>. Lorsque <m>y_0=0</m>, la coupe
+      est réduite à l'origine. En s'éloignant du plan <m>xz</m>, dans une direction ou l'autre,
       c'est-à-dire lorsque <m>|y_0|</m> augmente, le rayon augmente linéairement. La surface complète
       consiste en un ensemble de ces cercles empilés sur le côté. Il s'agit d'un
       cône circulaire centré sur l'axe des <m>y</m>.
@@ -955,8 +952,8 @@
 
         <figure xml:id="fig-appariement-contours">
           <caption>
-            Les courbes de niveau, dans l'ordre <m>\text{I}</m>–<m>\text{VI}</m> des
-            fonctions (a)–(f) ci-dessus.
+            Les courbes de niveau des fonctions (a)–(f) ci-dessus, identifiées de
+            <m>\text{I}</m> à <m>\text{VI}</m>.
           </caption>
           <image xml:id="sageplot-appariement-contours">
             <description>
@@ -1002,7 +999,7 @@ G
             Applet interactif : choisir une lettre pour afficher la surface
             correspondante.
           </caption>
-          <interactive platform="sage" aspect="5:6" width="100%" preview="/images/Sage3D-Statique/Preview-Exercice-appariement.png">
+          <interactive platform="sage" aspect="5:6" width="100%" preview="images/Sage3D-Statique/Preview-Exercice-appariement.png">
             <description>
               <p>Des boutons permettant de choisir l'une des six lettres A à
               F ; la surface correspondante s'affiche alors, une seule à la
@@ -1132,7 +1129,7 @@ def _(numero=selector(['A','B','C','D','E','F'], label="Surface", buttons=True))
       </md>
       </p>
 
-      <p>Une petite vérification : en élevant au carré les deux côtés de l'équation dans <m>(*)</m>, on a ajouté une autre solution, <m>\frac{|z|}{3}+1=-y</m>. Assurons-nous de ne pas nous être éloignés de notre diagramme.
+      <p>Une petite vérification : en élevant au carré les deux côtés de l'équation précédente pour obtenir <m>(*)</m>, on a ajouté une autre branche, <m>\frac{|z|}{3}+1=-y</m>. Vérifions qu'elle décrit la moitié gauche de la coupe.
       </p>
 
       <p><md>
@@ -1157,9 +1154,9 @@ def _(numero=selector(['A','B','C','D','E','F'], label="Surface", buttons=True))
        \end{cases}
       </mrow><mrow>
       &amp;\Leftrightarrow&amp;&amp;  \begin{cases}
-      z =\pm \underbrace{3(y-1)}_{\text{positif}} &amp; y\geqslant1
+      z =\pm \underbrace{3(y-1)}_{\geqslant 0} &amp; y\geqslant1
       \\
-      z=\pm \underbrace{3(y+1)}_{\text{négatif}} &amp; y\leqslant-1
+      z=\pm \underbrace{3(y+1)}_{\leqslant 0} &amp; y\leqslant-1
        \end{cases}
       </mrow><mrow>
       &amp;\Leftrightarrow&amp;&amp;  \begin{cases}
